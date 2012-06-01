@@ -7,7 +7,7 @@
 * Google+
 
 ## Development Tool
-* Eclipse
+* Eclipse: if you want to develop KissMDA you'll need Eclipse 3.7 with m2e plugin. For formatting the code please use _Eclipse [built-in]_ formatter and standard Eclipse style.
 
 ## Continuous Integration
 * [Continuous Integration with CloudBees Jenkins](https://buildhive.cloudbees.com/job/crowdcode-de/job/KissMDA/)
