@@ -1,8 +1,10 @@
 # We use following tools for the development
 
 ## Discussion Forum and Mailinglist
+* Google Groups
 
 ## Community
+* Google+
 
 ## Development Tool
 * Eclipse
