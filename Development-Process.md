@@ -1,4 +1,4 @@
-We use following tools for the development.
+We use following tools for the development of KissMDA.
 
 ## Discussion Forum and Mailinglist
 * Google Groups
