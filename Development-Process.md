@@ -1,7 +1,7 @@
 We use following tools for the development of KissMDA.
 
 ## Discussion Forum and Mailinglist
-* Google Groups
+* [KissMDA Google Groups](https://groups.google.com/forum/#!forum/kissmda)
 
 ## Community
 * Google+
