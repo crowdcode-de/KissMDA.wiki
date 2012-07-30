@@ -4,7 +4,7 @@ We use following tools for the development of KissMDA.
 * [KissMDA Google Groups](https://groups.google.com/forum/#!forum/kissmda)
 
 ## Community
-* [KissMDA Google+](https://plus.google.com/b/118347092823913152560/)
+* [KissMDA Google+](https://plus.google.com/u/0/b/118347092823913152560/118347092823913152560/posts)
 
 ## Development Tool
 * Eclipse: if you want to develop KissMDA you'll need Eclipse 3.7 with m2e plugin. For formatting the code please use _Eclipse [built-in]_ formatter and standard Eclipse style.
