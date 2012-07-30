@@ -7,3 +7,4 @@ Important links to learn how to use Eclipse UML2 programmatically:
 ## Programming with JDT to create Java source code
 This link is a good starting point:
 * StackOverflow: http://stackoverflow.com/questions/121324/a-java-api-to-generate-java-source-files
+* Eclipse JDT help file: http://help.eclipse.org/juno/topic/org.eclipse.jdt.doc.isv/guide/jdt_api_manip.htm?cp=3_0_0_1
