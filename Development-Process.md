@@ -10,6 +10,7 @@ We use following tools for the development of KissMDA.
 * Eclipse: if you want to develop KissMDA you'll need Eclipse 3.7 with m2e plugin. 
 * For formatting the code please use _Eclipse [built-in]_ formatter and standard Eclipse style.
 * To be able to open the UML model easily you need to install the UML2 Extender SDK, see this [UML2 with Eclipse introduction](UML2 Extender SDKhttp://wiki.eclipse.org/MDT/UML2/Getting_Started_with_UML2).
+* Or you use one of the best UML tool available on the market [MagicDraw](http://www.nomagic.com/products/magicdraw.html).
 
 ## Continuous Integration
 * [Continuous Integration with CloudBees Jenkins](https://buildhive.cloudbees.com/job/crowdcode-de/job/KissMDA/): we use BuildHive from CloudBees to build the code on Jenkins, very cool!
