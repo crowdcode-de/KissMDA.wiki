@@ -16,7 +16,7 @@
 * Don't forget to unit test and integration test your cartridge's codes. For this purpose you need to build a UML model which uses the UML profile as if you were an [application developer](Introduction-App-Developers).
 * That's it. 
 * Important to remember:
-   * Use **Java **as much as you can, _**do not use DSL**_ or what so ever those hype scripting languages.
+   * Use **Java** as much as you can, _**do not use DSL**_ or what so ever those hype scripting languages.
    * Keep the cartridge as simple as you can, structure and refactor them wisely, use Dependency Injection framework like Guice or SpringFramework.
    * Always unit and integration test!
 
