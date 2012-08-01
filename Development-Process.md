@@ -7,7 +7,8 @@ We use following tools for the development of KissMDA.
 * [KissMDA Google+](https://plus.google.com/u/0/b/118347092823913152560/118347092823913152560/posts)
 
 ## Development Tool
-* Eclipse: if you want to develop KissMDA you'll need Eclipse 3.7 with m2e plugin. For formatting the code please use _Eclipse [built-in]_ formatter and standard Eclipse style.
+* Eclipse: if you want to develop KissMDA you'll need Eclipse 3.7 with m2e plugin. 
+* For formatting the code please use _Eclipse [built-in]_ formatter and standard Eclipse style.
 * To be able to open the UML model easily you need to install the UML2 Extender SDK, see this [UML2 with Eclipse introduction](UML2 Extender SDKhttp://wiki.eclipse.org/MDT/UML2/Getting_Started_with_UML2).
 
 ## Continuous Integration
