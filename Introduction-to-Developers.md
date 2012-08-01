@@ -1,1 +1,0 @@
-This is the introduction for Application and Cartridge developers.
