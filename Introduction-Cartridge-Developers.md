@@ -7,5 +7,7 @@
 ### What are your steps to create a cartrige for KissMDA?
 * You create a Maven project based on KissMDA Cartridge Maven archetype: [kissmda-maven-cartridge-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-cartridge-archetype)
 * You need to learn how to use [UML2 and JDT frameworks for Eclipse](Programming-with-Eclipse-UML2-and-JDT).
+* You need to know what functionalities we already offer from our [kissmda-core](https://github.com/crowdcode-de/KissMDA/tree/master/core/kissmda-core) component.
+
 
 ### Do we have an example of a cartridge which powered by KissMDA?
