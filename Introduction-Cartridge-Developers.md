@@ -11,3 +11,4 @@
 
 
 ### Do we have an example of a cartridge which powered by KissMDA?
+* Yes, here we are: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java)
