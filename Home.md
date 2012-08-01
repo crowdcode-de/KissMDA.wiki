@@ -1,5 +1,6 @@
 Welcome to the KissMDA Wiki!
 
 In this Wiki you will find all important documents about KissMDA project. At the moment we have following information for you:
+* [[Introduction for Application and Cartridge Developers|Introduction-Developers]]
 * [[Development Process|Development-Process]]
 * [[Programming with Eclipse UML2 and JDT|Programming-with-Eclipse-UML2-and-JDT]]
