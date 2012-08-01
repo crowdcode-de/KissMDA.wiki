@@ -1,2 +1,2 @@
 You are a _**Cartridge Developer**_ if...
-* You want to offer other application developers something that they can model and generate.
+* You want to offer other [application developers](Introduction-App-Developers) something that they can model and generate.
