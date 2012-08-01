@@ -9,6 +9,7 @@
 * You model your application with your chosen UML2 tool, like MagicDraw or just [plain Eclipse](http://wiki.eclipse.org/MDT/UML2/Getting_Started_with_UML2).
 * You generate with Maven some of generated sources under target/generated-sources and extend all the codes with your own codes.
 * That's it. 
+* Don't forget to unit test and integration test your codes.
 * Important to remember: 
    * Your _**UML model is your source code**_, so handle it with care!
    * Never commit generated codes and files into your versioning system! _**Only commit the real source codes!**_
