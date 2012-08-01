@@ -7,4 +7,4 @@ What are your steps to create an application powered by KissMDA?
 * You configure the [KissMDA Maven plugin](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-plugin) to use one or many of the available cartridges.
 * You model your application with your chosen UML2 tool, like MagicDraw or just [plain Eclipse](http://wiki.eclipse.org/MDT/UML2/Getting_Started_with_UML2).
 * You generate with Maven some of generated sources under target/generated-sources and extend all the codes with your own codes.
-* That's it. Important to remember: your UML model **IS** your code and handle it with care!
+* That's it. Important to remember: your UML model **_IS_** your code, so handle it with care!
