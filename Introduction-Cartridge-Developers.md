@@ -15,6 +15,10 @@
 * You need to design your _**UML profile**_. This is the "language" of your own. Based on this profile you will design your _**transformator**_ (== the code that reads your UML model and generates some stuffs (Java class, XML files, etc.) based on your UML profile).
 * Don't forget to unit test and integration test your cartridge's codes. For this purpose you need to build a UML model which uses the UML profile as if you were an [application developer](Introduction-App-Developers).
 * That's it. 
+* Important to remember:
+   * Use **Java **as much as you can, _**do not use DSL**_ or what so ever those hype scripting languages.
+   * Keep the cartridge as simple as you can, structure and refactor them wisely, use Dependency Injection framework like Guice or SpringFramework.
+   * Always unit and integration test!
 
 ### Do we have an example of a cartridge which powered by KissMDA?
 * Yes, here we are: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java)
