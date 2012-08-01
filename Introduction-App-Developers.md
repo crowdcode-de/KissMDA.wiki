@@ -11,7 +11,7 @@
 * That's it. 
 * Important to remember: 
    * Your _**UML model is your code**_, so handle it with care!
-   * Never commit generated codes and files into your versioning system! _**Only commit the sources**_.
+   * Never commit generated codes and files into your versioning system! _**Only commit the real sources!**_
 
 
 ### Do we have an example of an application which powered by KissMDA?
