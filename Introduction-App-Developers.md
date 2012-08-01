@@ -1,3 +1,3 @@
 You are an _**Application Developer**_ if...
 * You develop your Java application and want to use the power of Model Driven Software Development with UML2.
-* You are using the KissMDA cartridges available which are build by one or many cartrige developers.
+* You are using the KissMDA cartridges available which are build by one or many [cartrige developers](Introduction-Cartridge-Developers).
