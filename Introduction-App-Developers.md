@@ -9,4 +9,4 @@ What are your steps to create an application powered by KissMDA?
 * You generate with Maven some of generated sources under target/generated-sources and extend all the codes with your own codes.
 * That's it. Important to remember: 
    * Your _**UML model is your code**_, so handle it with care!
-   * Never commit generated codes and files into your versioning system! _Only commit the sources_.
+   * Never commit generated codes and files into your versioning system! _**Only commit the sources**_.
