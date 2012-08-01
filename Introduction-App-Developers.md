@@ -4,4 +4,5 @@ You are an _**Application Developer**_ if...
 
 What are your steps to create an application powered by KissMDA?
 * You create a Maven project based on KissMDA App Maven archetype: [kissmda-maven-app-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-app-archetype).
-* You configure the [KissMDA Maven plugin](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-plugin) to use one or many of the cartridges.
+* You configure the [KissMDA Maven plugin](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-plugin) to use one or many of the available cartridges.
+* You model your application with your chosen UML2 tool, like MagicDraw or just [plain Eclipse](http://wiki.eclipse.org/MDT/UML2/Getting_Started_with_UML2).
