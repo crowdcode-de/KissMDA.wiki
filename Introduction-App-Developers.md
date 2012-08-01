@@ -11,3 +11,6 @@ What are your steps to create an application powered by KissMDA?
 * Important to remember: 
    * Your _**UML model is your code**_, so handle it with care!
    * Never commit generated codes and files into your versioning system! _**Only commit the sources**_.
+
+Do we have an example of an application which powered by KissMDA?
+* Yes, here we are: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test). This app uses following cartridge: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java)
