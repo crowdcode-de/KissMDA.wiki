@@ -8,7 +8,7 @@
 * You create a Maven project based on KissMDA Cartridge Maven archetype: [kissmda-maven-cartridge-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-cartridge-archetype)
 * You need to learn how to use [UML2 and JDT frameworks for Eclipse](Programming-with-Eclipse-UML2-and-JDT).
 * You need to know what functionalities we already offer from our [kissmda-core](https://github.com/crowdcode-de/KissMDA/tree/master/core/kissmda-core) component.
-* You need to design your _**UML profile**_. This is the "language" of your own. Based on this profile you will design your transformator (the code that read your UML model and generate some stuffs based on your UML profile).
+* You need to design your _**UML profile**_. This is the "language" of your own. Based on this profile you will design your _**transformator **_(== the code that read your UML model and generate some stuffs based on your UML profile).
 
 
 ### Do we have an example of a cartridge which powered by KissMDA?
