@@ -2,6 +2,7 @@ We use a lot of Eclipse UML2 and Eclipse JDT. We model everything with UML2 and 
 
 ## Programming with UML2
 Important links to learn how to use Eclipse UML2 programmatically:
+* [Introduction to UML2](http://wiki.eclipse.org/MDT/UML2/Getting_Started_with_UML2)
 * [UML2 JavaDoc from Eclipse](http://help.eclipse.org/indigo/nav/57)
 * Good examples how to deal with UML2 and data types: 
    * [Fornax Cartridge Java - DataTypeHelper](https://fornax.svn.sourceforge.net/svnroot/fornax/trunk/cartridges/uml2/JavaBasic/fornax-cartridges-uml2-javabasic-generator/src/main/java/org/fornax/cartridges/uml2/javabasic/DataTypeHelper.java)
