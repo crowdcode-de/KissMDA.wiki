@@ -11,7 +11,7 @@
    * JDT for creating Java source codes.
    * JAXB or Java DOM API for creating XML files.
 * Of course you can use template engines such as [Apache Velocity](http://velocity.apache.org) or [FreeMarker](http://freemarker.sourceforge.net) to create files you may need but you need to integrate those frameworks by yourself in your own cartridge.
-* You need to know what functionalities we already offer from our [kissmda-core](https://github.com/crowdcode-de/KissMDA/tree/master/core/kissmda-core) component.
+* You need to know what functionalities we already offer from our [kissmda-core](https://github.com/crowdcode-de/KissMDA/tree/master/core/kissmda-core) component so you can reuse them.
 * You need to design your _**UML profile**_. This is the "language" of your own. Based on this profile you will design your _**transformator **_(== the code that reads your UML model and generates some stuffs (Java class, XML files, etc.) based on your UML profile).
 * Don't forget to unit test and integration test your cartridge's codes. For this purpose you need to build a UML model which uses the UML profile as if you were an [application developer](Introduction-App-Developers).
 * That's it. 
