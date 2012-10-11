@@ -23,3 +23,5 @@
 The simple application "kissmda-app-test" consists of just three classes:
 
 [[https://raw.github.com/crowdcode-de/KissMDA/master/app-examples/kissmda-app-test/src/main/docs/testapp-classdiagram.jpg]]
+
+From these three Entity classes we just want to generate the Java interfaces.
