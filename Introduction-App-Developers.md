@@ -30,7 +30,7 @@ From these three Entity classes we just want to generate the Java interfaces. Wh
 Yes, this is the first step we need to make and here is the Maven project: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test).
 
 #### (2) We need one or more KissMDA cartridges to generate artifacts from the UML model
-We choose to use the cartridge "kissmda-cartridges-simple-java", which just generates the Java interfaces out of the Entity classes. 
+We choose to use the cartridge [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java), which just generates the Java interfaces out of the Entity classes. 
 * In our pom.xml we need to add **kissmda-maven-plugin** which takes the UML model and use the given cartridge and generate the source codes. Here is the [pom.xml](https://github.com/crowdcode-de/KissMDA/blob/master/app-examples/kissmda-app-test/pom.xml).
 * We also need the **build-helper-maven-plugin** which takes the target directory (target/generated-sources/java) and add it into the compiler source directory, so that we can compile the generated classes.
 
