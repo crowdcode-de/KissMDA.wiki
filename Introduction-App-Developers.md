@@ -42,6 +42,7 @@ As we see above, the class diagram is just very simple.
 
 #### We need try to generate from the UML model to our first Java interfaces
 * Don't forget this: **never ever** put the generated files into the versioning system (Git, SVN)!
+* In Maven we have "target" directory. Our generated Java source codes can be found in this standard Maven directory: **target/generated-sources/java**.
 
 #### We need to write the first Java implementations of the interfaces
 
