@@ -38,3 +38,5 @@ Yes, this is the first step we need to make and here is the Maven project: [kiss
 #### We need to write the first Java implementations of the interfaces
 
 #### We should write the JUnit test 
+
+#### Enjoy the nice documentation which is always up-to-date!
