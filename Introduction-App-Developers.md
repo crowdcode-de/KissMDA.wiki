@@ -24,7 +24,7 @@ The simple application "kissmda-app-test" consists of just three classes:
 
 [[https://raw.github.com/crowdcode-de/KissMDA/master/app-examples/kissmda-app-test/src/main/docs/testapp-classdiagram.jpg]]
 
-From these three Entity classes we just want to generate the Java interfaces. What should we do? Let's take a fast look!
+From these three Entity classes we just want to generate the Java interfaces. What should we do? Let's take a fast look at our _**Seven Steps to Heaven**_!
 
 #### (1) We need a Maven project
 Yes, this is the first step we need to make and here is the Maven project: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test).
