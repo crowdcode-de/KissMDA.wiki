@@ -28,3 +28,13 @@ From these three Entity classes we just want to generate the Java interfaces. Wh
 
 #### We need a Maven project
 Yes, this is the first step we need to make and here is the Maven project: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test).
+
+#### We need one or more KissMDA cartridges to generate from the UML model
+
+#### We need a UML model
+
+#### We need try to generate from the UML model to our first Java interfaces
+
+#### We need to write the first Java implementations of the interfaces
+
+#### We should write the JUnit test 
