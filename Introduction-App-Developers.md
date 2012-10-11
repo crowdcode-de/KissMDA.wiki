@@ -41,10 +41,12 @@ As we see above, the class diagram is just very simple.
 * We need to know how to mark our model with Stereotypes and Tagged Values. In our example just take a look at this file: [Readme of kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/README.md).
 
 #### We need try to generate from the UML model to our first Java interfaces
+* Just use **mvn generate-sources** to generate the codes.
 * Don't forget this: **never ever** put the generated files into the versioning system (Git, SVN)!
 * In Maven we have "target" directory. Our generated Java source codes can be found in this standard Maven directory: **target/generated-sources/java**.
 
 #### We need to write the first Java implementations of the interfaces
+* Implement the Java classes which implement the generated interfaces, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/java/de/crowdcode/kissmda/examples/apptest).
 
 #### We should write the JUnit test 
 
