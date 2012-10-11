@@ -18,3 +18,10 @@
 
 ### Do we have an example of an application which powered by KissMDA?
 * Yes, here we are: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test). This app uses following cartridge: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java)
+
+### Simple Application "kissmda-app-test" using "kissmda-cartridges-simple-java"
+The application consists of just three classes:
+
+https://github.com/crowdcode-de/KissMDA/blob/master/app-examples/kissmda-app-test/src/main/docs/testapp-classdiagram.jpg?raw=true
+
+
