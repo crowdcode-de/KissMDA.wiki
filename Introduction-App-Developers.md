@@ -36,7 +36,8 @@ We choose to use the cartridge "kissmda-cartridges-simple-java", which just gene
 
 #### We need an UML model
 As we see above, the class diagram is just very simple.
-* We use MagicDraw to create our UML model. Here is the location of the model file: [**test-uml.mdzip**](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/resources/model)
+* We use MagicDraw to create our UML model. Here is the location of the model file: [test-uml.mdzip](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/resources/model)
+* We need to export the MagicDraw model into EMF UML2 file in this directory: [emf](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/resources/model/emf). This is the file which will be read by the cartridge: [test-uml.uml](https://github.com/crowdcode-de/KissMDA/blob/master/app-examples/kissmda-app-test/src/main/resources/model/emf/test-uml.uml)
 
 #### We need try to generate from the UML model to our first Java interfaces
 
