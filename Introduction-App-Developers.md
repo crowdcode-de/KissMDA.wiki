@@ -34,7 +34,9 @@ We choose to use the cartridge "kissmda-cartridges-simple-java", which just gene
 * In our pom.xml we need to add **kissmda-maven-plugin** which takes the UML model and use the given cartridge and generate the source codes. Here is the [pom.xml](https://github.com/crowdcode-de/KissMDA/blob/master/app-examples/kissmda-app-test/pom.xml).
 * We also need the **build-helper-maven-plugin** which takes the target directory (target/generated-sources/java) and add it into the compiler source directory, so that we can compile the generated classes.
 
-#### We need a UML model
+#### We need an UML model
+As we see above, the class diagram is just very simple.
+* We use !MagicDraw to create our UML model. Here is the location of the model file: [**test-uml.mdzip**](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/resources/model)
 
 #### We need try to generate from the UML model to our first Java interfaces
 
