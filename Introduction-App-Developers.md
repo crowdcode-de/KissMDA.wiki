@@ -49,5 +49,6 @@ As we see above, the class diagram is just very simple.
 * Write the Java classes which implement the generated interfaces, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/java/de/crowdcode/kissmda/examples/apptest).
 
 #### We should write the JUnit test 
+* Don't forget to write the test, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/test/java/de/crowdcode/kissmda/examples/apptest)
 
 #### Enjoy the nice documentation which is always up-to-date!
