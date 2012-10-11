@@ -30,37 +30,7 @@ From these three Entity classes we just want to generate the Java interfaces. Wh
 Yes, this is the first step we need to make and here is the Maven project: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test).
 
 #### We need one or more KissMDA cartridges to generate from the UML model
-We choose to use the cartridge "kissmda-cartridges-simple-java", which just generates the Java interfaces out of the Entity classes.
-
-`
-<plugin>
-				<groupId>de.crowdcode.kissmda.maven.plugin</groupId>
-				<artifactId>kissmda-maven-plugin</artifactId>
-				<version>1.0.0-SNAPSHOT</version>
-				<dependencies>
-					<dependency>
-						<groupId>de.crowdcode.kissmda.cartridges</groupId>
-						<artifactId>kissmda-cartridges-simple-java</artifactId>
-						<version>1.0.0-SNAPSHOT</version>
-					</dependency>
-				</dependencies>
-				<executions>
-					<execution>
-						<phase>generate-sources</phase>
-						<goals>
-							<goal>generate</goal>
-						</goals>
-					</execution>
-				</executions>
-				<configuration>
-					<transformerScanPackageNames>
-						<transformerScanPackageName>de.crowdcode.kissmda.cartridges</transformerScanPackageName>
-					</transformerScanPackageNames>
-					<modelFile>src/main/resources/model/emf/test-uml.uml</modelFile>
-				</configuration>
-			</plugin>
-
-`
+We choose to use the cartridge "kissmda-cartridges-simple-java", which just generates the Java interfaces out of the Entity classes. In our pom.xml we need to add kissmda-maven-plugin which takes the UML model and use the given cartridge and generate the source codes. Here is the [pom.xml](https://github.com/crowdcode-de/KissMDA/blob/master/app-examples/kissmda-app-test/pom.xml).
 
 #### We need a UML model
 
