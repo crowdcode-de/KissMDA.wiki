@@ -22,6 +22,6 @@
 ### Simple Application "kissmda-app-test" using "kissmda-cartridges-simple-java"
 The application consists of just three classes:
 
-[https://github.com/crowdcode-de/KissMDA/blob/master/app-examples/kissmda-app-test/src/main/docs/testapp-classdiagram.jpg?raw=true]
+[Class Diagram]https://github.com/crowdcode-de/KissMDA/blob/master/app-examples/kissmda-app-test/src/main/docs/testapp-classdiagram.jpg?raw=true
 
 
