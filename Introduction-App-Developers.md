@@ -46,7 +46,7 @@ As we see above, the class diagram is just very simple.
 * In Maven we have "target" directory. Our generated Java source codes can be found in this standard Maven directory: **target/generated-sources/java**.
 
 #### We need to write the first Java implementations of the interfaces
-* Implement the Java classes which implement the generated interfaces, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/java/de/crowdcode/kissmda/examples/apptest).
+* Write the Java classes which implement the generated interfaces, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/java/de/crowdcode/kissmda/examples/apptest).
 
 #### We should write the JUnit test 
 
