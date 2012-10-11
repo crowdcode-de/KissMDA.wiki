@@ -26,29 +26,29 @@ The simple application "kissmda-app-test" consists of just three classes:
 
 From these three Entity classes we just want to generate the Java interfaces. What should we do? Let's take a fast look!
 
-#### We need a Maven project
+#### (1) We need a Maven project
 Yes, this is the first step we need to make and here is the Maven project: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test).
 
-#### We need one or more KissMDA cartridges to generate from the UML model
+#### (2) We need one or more KissMDA cartridges to generate artifacts from the UML model
 We choose to use the cartridge "kissmda-cartridges-simple-java", which just generates the Java interfaces out of the Entity classes. 
 * In our pom.xml we need to add **kissmda-maven-plugin** which takes the UML model and use the given cartridge and generate the source codes. Here is the [pom.xml](https://github.com/crowdcode-de/KissMDA/blob/master/app-examples/kissmda-app-test/pom.xml).
 * We also need the **build-helper-maven-plugin** which takes the target directory (target/generated-sources/java) and add it into the compiler source directory, so that we can compile the generated classes.
 
-#### We need an UML model
+#### (3) We need an UML model
 As we see above, the class diagram is just very simple.
 * We use MagicDraw to create our UML model. Here is the location of the model file: [test-uml.mdzip](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/resources/model)
 * We need to export the MagicDraw model into EMF UML2 file in this directory: [emf](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/resources/model/emf). This is the file which will be read by the cartridge: [test-uml.uml](https://github.com/crowdcode-de/KissMDA/blob/master/app-examples/kissmda-app-test/src/main/resources/model/emf/test-uml.uml)
 * We need to know how to mark our model with Stereotypes and Tagged Values. In our example just take a look at this file: [Readme of kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/README.md).
 
-#### We need try to generate from the UML model to our first Java interfaces
+#### (4) We need try to generate from the UML model to our first Java interfaces
 * Just use **mvn generate-sources** to generate the codes.
 * Don't forget this: **never ever** put the generated files into the versioning system (Git, SVN)!
 * In Maven we have "target" directory. Our generated Java source codes can be found in this standard Maven directory: **target/generated-sources/java**.
 
-#### We need to write the first Java implementations of the interfaces
+#### (5) We need to write the first Java implementations of the interfaces
 * Write the Java classes which implement the generated interfaces, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/java/de/crowdcode/kissmda/examples/apptest).
 
-#### We should write the JUnit test 
+#### (6) We should write the JUnit test 
 * Don't forget to write the test, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/test/java/de/crowdcode/kissmda/examples/apptest)
 
-#### Enjoy the nice documentation which is always up-to-date!
+#### (7) Enjoy your coffee and the nice documentation which is always up-to-date!
