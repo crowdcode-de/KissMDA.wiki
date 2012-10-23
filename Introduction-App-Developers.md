@@ -46,7 +46,7 @@ As we see above, the class diagram is just very simple.
 * In Maven we have "target" directory. Our generated Java source codes can be found in this standard Maven directory: **target/generated-sources/java**.
 * Here is our generated codes:
 
-`
+```
     package de.crowdcode.kissmda.testapp;
     public interface Person {
       public Integer calculateAge();
@@ -59,7 +59,7 @@ As we see above, the class diagram is just very simple.
       public de.crowdcode.kissmda.testapp.components.Company getCompany();
       public void setCompany(  de.crowdcode.kissmda.testapp.components.Company company);
     }
-`
+```
 
 #### (5) We need to write the first Java implementations of the interfaces
 * Write the Java classes which implement the generated interfaces, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/java/de/crowdcode/kissmda/examples/apptest).
