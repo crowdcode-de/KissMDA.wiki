@@ -44,7 +44,7 @@ As we see above, the class diagram is just very simple.
 * Just use **mvn generate-sources** to generate the codes.
 * Don't forget this: **never ever** put the generated files into the versioning system (Git, SVN)!
 * In Maven we have "target" directory. Our generated Java source codes can be found in this standard Maven directory: **target/generated-sources/java**.
-* Here is our generated codes for the **Person Entity**:
+* Here is our generated Java Interface code for the **Person Entity**:
 
 ```
     package de.crowdcode.kissmda.testapp;
