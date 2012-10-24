@@ -96,4 +96,4 @@ public interface Company {
 * Don't forget to write the test, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/test/java/de/crowdcode/kissmda/examples/apptest)
 
 #### (7) Enjoy your coffee and the nice documentation which is always up-to-date!
-Yes, this is the reality: you always have up-to-date documentation on the high level. This means you will have a very good overview about your application at any time!
+Yes, **this is the reality:** you always have up-to-date documentation on a very high level. This means you will have a very good overview about your application at any time!
