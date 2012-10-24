@@ -24,7 +24,7 @@
 * Yes, here we are: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java)
 
 ### Simple Cartridge "kissmda-cartridges-simple-java"
-Thia simple cartridge just create a Java Interface out of Entities. Here is a short description of this cartridge: [Readme file of the cartridge](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/README.md). Let's take a fast look at our **_Seven Steps Down to Earth**!
+Thia simple cartridge just create a Java Interface out of Entities. Here is a short description of this cartridge: [Readme file of the cartridge](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/README.md). Let's take a fast look at our **_Seven Steps Down to Earth_**!
 
 #### (1) We need a Maven project
 
