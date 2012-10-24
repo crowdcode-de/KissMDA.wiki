@@ -24,4 +24,20 @@
 * Yes, here we are: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java)
 
 ### Simple Cartridge "kissmda-cartridges-simple-java"
-Thia simple cartridge just create a Java Interface out of Entities. Here is a short description of this cartridge: [Readme file of the cartridge](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/README.md).
+Thia simple cartridge just create a Java Interface out of Entities. Here is a short description of this cartridge: [Readme file of the cartridge](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/README.md). Let's take a fast look at our **_Seven Steps Down to Earth**!
+
+#### (1) We need a Maven project
+
+#### (2) Implement the Transformer Interface
+
+#### (3) Get the "Root" UML package and iterate through all the elements which have Stereotypes we defined before
+
+#### (4) Create Java, XML with JDT, DOM, all in Java
+
+#### (5) Unit test every single classes we write
+
+#### (6) Generate the file as we need
+
+#### (7) Enjoy your coffee and the nice generated Java classes, XML files or all other artefacts!
+Yes, **this is the reality:** you only work with the best code editor ever: Java code editor with Eclipse!
+
