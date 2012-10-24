@@ -27,6 +27,7 @@
 Thia simple cartridge just create a Java Interface out of Entities. Here is a short description of this cartridge: [Readme file of the cartridge](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/README.md). Let's take a fast look at our **_Seven Steps Down to Earth_**!
 
 #### (1) We need a Maven project
+Yes, this is the first step we need to make and here is an example Maven catrjdge project: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java). To create a new Maven cartridge project we can use the Maven archetype: [kissmda-maven-cartridge-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-cartridge-archetype).
 
 #### (2) Implement the Transformer Interface
 
@@ -40,4 +41,3 @@ Thia simple cartridge just create a Java Interface out of Entities. Here is a sh
 
 #### (7) Enjoy your coffee and the nice generated Java classes, XML files or all other artefacts!
 Yes, **this is the reality:** you only work with the best code editor ever: Java code editor with Eclipse!
-
