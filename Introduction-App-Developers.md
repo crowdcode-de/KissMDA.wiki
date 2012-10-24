@@ -74,6 +74,21 @@ public interface Address {
 }
 ```
 
+* Here is our generated Java Interface code for the **Company Entity**:
+
+```
+package de.crowdcode.kissmda.testapp.components;
+public interface Company {
+  public String getName();
+  public void setName(String name);
+  public Double getValue();
+  public void setValue(Double value);
+  public java.util.Date getCreated();
+  public void setCreated(java.util.Date created);
+}
+```
+
+
 #### (5) We need to write the first Java implementations of the interfaces
 * Write the Java classes which implement the generated interfaces, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/java/de/crowdcode/kissmda/examples/apptest).
 
