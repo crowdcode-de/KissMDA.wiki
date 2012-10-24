@@ -27,7 +27,7 @@ The simple application "kissmda-app-test" consists of just three classes:
 From these three Entity classes we just want to generate the Java interfaces. What should we do? Let's take a fast look at our _**Seven Steps to Heaven**_!
 
 #### (1) We need a Maven project
-Yes, this is the first step we need to make and here is the Maven project: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test).
+Yes, this is the first step we need to make and here is an example Maven project: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test). To create a new Maven app project we can use the Maven archetype: [kissmda-maven-app-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-app-archetype)
 
 #### (2) We need one or more KissMDA cartridges to generate artifacts from the UML model
 We choose to use the cartridge [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java), which just generates the Java interfaces out of the Entity classes. 
