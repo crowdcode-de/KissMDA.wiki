@@ -48,38 +48,7 @@ public class SimpleJavaTransformer implements Transformer {
 	public void transform(Context context) throws TransformerException {
 		this.context = context;
 		try {
-			// Get the root package
-			org.eclipse.uml2.uml.Package outPackage = getRootPackage(context);
-			sourceDirectoryPackageName = "";
-
-			// Check the stereotype of the root package
-			checkStereotypeRootPackage(outPackage);
-
-			// Get all elements with defined stereotypes
-			EList<Element> list = outPackage.allOwnedElements();
-			for (Element element : list) {
-				EList<Stereotype> stereotypes = element.getAppliedStereotypes();
-				for (Stereotype stereotype : stereotypes) {
-					if (stereotype.getName().equals(STEREOTYPE_SOURCEDIRECTORY)) {
-						// From this SourceDirectory we can work...
-						org.eclipse.uml2.uml.Package packagez = (org.eclipse.uml2.uml.Package) element;
-						sourceDirectoryPackageName = packagez.getName();
-						logger.info("SourceDirectory package name: "
-								+ sourceDirectoryPackageName);
-					}
-					if (stereotype.getName().equals(STEREOTYPE_ENTITY)) {
-						// Stereotype Interface
-						Class clazz = (Class) element;
-						logger.info("Class: " + clazz.getName() + " - "
-								+ "Stereotype: " + stereotype.getName());
-						// Generate the interface for this class
-						String compilationUnit = interfaceGenerator
-								.generateInterface(clazz,
-										sourceDirectoryPackageName);
-						generateClassFile(clazz, compilationUnit);
-					}
-				}
-			}
+			...
 		} catch (URISyntaxException e) {
 			throw new TransformerException(e);
 		} catch (IOException e) {
