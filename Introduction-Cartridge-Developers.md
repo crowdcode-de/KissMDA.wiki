@@ -154,6 +154,17 @@ Here is an example of a JUnit test class: [nterfaceGeneratorTest.java](https://g
 
 #### (6) Generate the file as we need them
 
+```
+...
+        private void generateClassFile(Class clazz, String compilationUnit)
+			throws IOException {
+		String fullPackageName = packageHelper.getFullPackageName(clazz,
+				sourceDirectoryPackageName);
+		fileWriter.createFile(context, fullPackageName, clazz.getName(),
+				compilationUnit);
+	}
+...
+```
 
 #### (7) Enjoy your coffee and the nice generated Java classes, XML files or all other artefacts!
 Yes, **this is the reality:** you only work with the best code editor ever: Java code editor with Eclipse!
