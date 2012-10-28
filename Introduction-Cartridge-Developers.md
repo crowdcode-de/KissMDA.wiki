@@ -30,6 +30,7 @@ Thia simple cartridge just create a Java Interface out of Entities. Here is a sh
 Yes, this is the first step we need to make and here is an example Maven catrjdge project: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java). To create a new Maven cartridge project we can use the Maven archetype: [kissmda-maven-cartridge-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-cartridge-archetype).
 
 #### (2) Implement the Transformer Interface
+Here is the Java class file: [SimpleJavaTransformer.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/src/main/java/de/crowdcode/kissmda/cartridges/simplejava/SimpleJavaTransformer.java)
 
 ```
 public class SimpleJavaTransformer implements Transformer {
@@ -119,8 +120,40 @@ Here is an example creating a Java method with JDT: [InterfaceGenerator.java](ht
 ```
 
 #### (5) Unit test every single classes we write
+Here is an example of a JUnit test class: [nterfaceGeneratorTest.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/src/test/java/de/crowdcode/kissmda/cartridges/simplejava/InterfaceGeneratorTest.java)
 
-#### (6) Generate the file as we need
+```
+...
+        @SuppressWarnings("unchecked")
+	public void testGenerateClass() {
+		Class clazz = mock(Class.class);
+		when(clazz.getQualifiedName()).thenReturn(
+				"Data::de::crowdcode::kissmda::testapp::components::Company");
+		when(clazz.getName()).thenReturn("Company");
+
+		EList<Association> associations = new UniqueEList<Association>();
+		when(clazz.getAssociations()).thenReturn(associations);
+
+		EList<Interface> interfaces = new UniqueEList<Interface>();
+		when(clazz.getImplementedInterfaces()).thenReturn(interfaces);
+
+		AST ast = AST.newAST(AST.JLS3);
+		CompilationUnit cu = ast.newCompilationUnit();
+		TypeDeclaration td = ast.newTypeDeclaration();
+		td.setInterface(true);
+		td.modifiers().add(
+				ast.newModifier(Modifier.ModifierKeyword.PUBLIC_KEYWORD));
+		td.setName(ast.newSimpleName("Company"));
+
+		interfaceGenerator.generateClass(clazz, ast, cu);
+
+		assertTrue(td != null);
+	}
+...
+```
+
+#### (6) Generate the file as we need them
+
 
 #### (7) Enjoy your coffee and the nice generated Java classes, XML files or all other artefacts!
 Yes, **this is the reality:** you only work with the best code editor ever: Java code editor with Eclipse!
