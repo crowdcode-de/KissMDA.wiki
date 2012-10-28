@@ -98,7 +98,25 @@ public class SimpleJavaTransformer implements Transformer {
 ...
 ```
 
-#### (4) Create Java, XML with JDT, DOM, all in Java
+#### (4) Create Java, XML with JDT, DOM, all in Java 
+Here is an example creating a Java method with JDT: [InterfaceGenerator.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/src/main/java/de/crowdcode/kissmda/cartridges/simplejava/InterfaceGenerator.java)
+
+```
+...
+        @SuppressWarnings("unchecked")
+	public TypeDeclaration generateClass(Class clazz, AST ast,
+			CompilationUnit cu) {
+		String className = getClassName(clazz);
+		TypeDeclaration td = ast.newTypeDeclaration();
+		td.setInterface(true);
+		td.modifiers().add(
+				ast.newModifier(Modifier.ModifierKeyword.PUBLIC_KEYWORD));
+		td.setName(ast.newSimpleName(className));
+		cu.types().add(td);
+		return td;
+	}
+...
+```
 
 #### (5) Unit test every single classes we write
 
