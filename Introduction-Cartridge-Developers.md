@@ -120,7 +120,7 @@ Here is an example creating a Java method with JDT: [InterfaceGenerator.java](ht
 ```
 
 #### (5) Unit test every single classes we write
-Here is an example of a JUnit test class: [nterfaceGeneratorTest.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/src/test/java/de/crowdcode/kissmda/cartridges/simplejava/InterfaceGeneratorTest.java)
+Here is an example of a JUnit test class: [InterfaceGeneratorTest.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/src/test/java/de/crowdcode/kissmda/cartridges/simplejava/InterfaceGeneratorTest.java)
 
 ```
 ...
