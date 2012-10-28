@@ -30,7 +30,7 @@ Thia simple cartridge just create a Java Interface out of Entities. Here is a sh
 Yes, this is the first step we need to make and here is an example Maven catrjdge project: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java). To create a new Maven cartridge project we can use the Maven archetype: [kissmda-maven-cartridge-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-cartridge-archetype).
 
 #### (2) Implement the Transformer Interface
-Here is the Java class file: [SimpleJavaTransformer.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/src/main/java/de/crowdcode/kissmda/cartridges/simplejava/SimpleJavaTransformer.java)
+Here is an example of a Java class which implements the Transformer Interface: [SimpleJavaTransformer.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-cartridges-simple-java/src/main/java/de/crowdcode/kissmda/cartridges/simplejava/SimpleJavaTransformer.java)
 
 ```
 public class SimpleJavaTransformer implements Transformer {
@@ -46,10 +46,10 @@ public class SimpleJavaTransformer implements Transformer {
 	private Context context;
 
 	@Override
-	**public void transform(Context context) throws TransformerException {**
+	public void transform(Context context) throws TransformerException {
 		this.context = context;
 		try {
-                        **// Do something to transform from UML2 to Java, XML, or what so ever**
+                        // Do something to transform from UML2 to Java, XML, or what so ever
 			...
 		} catch (URISyntaxException e) {
 			throw new TransformerException(e);
@@ -152,7 +152,7 @@ Here is an example of a JUnit test class: [nterfaceGeneratorTest.java](https://g
 ...
 ```
 
-#### (6) Generate the file as we need them
+#### (6) Generate the output file as we need them
 
 ```
 ...
