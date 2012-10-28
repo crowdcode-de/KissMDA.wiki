@@ -48,6 +48,7 @@ public class SimpleJavaTransformer implements Transformer {
 	public void transform(Context context) throws TransformerException {
 		this.context = context;
 		try {
+                        // Do something to transform from UML2 to Java, XML, or what so ever
 			...
 		} catch (URISyntaxException e) {
 			throw new TransformerException(e);
