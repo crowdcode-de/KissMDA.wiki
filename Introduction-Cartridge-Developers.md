@@ -9,7 +9,7 @@
 * You need to learn how to use [UML2 and JDT frameworks for Eclipse](Programming-with-Eclipse-UML2-and-JDT) and other Java frameworks for generating stuffs you want to generate:
    * UML2 API for working with the UML2 file.
    * JDT for creating Java source codes.
-   * JAXB or Java DOM API for creating XML files.
+   * JAXB or Java DOM API or Java StAX API for creating XML files.
 * Of course you can use template engines such as [Apache Velocity](http://velocity.apache.org) or [FreeMarker](http://freemarker.sourceforge.net) to create files you may need but you need to integrate those frameworks by yourself in your own cartridge.
 * You need to know what functionalities we already offer from our [kissmda-core](https://github.com/crowdcode-de/KissMDA/tree/master/core/kissmda-core) component so you can reuse them.
 * You need to design your _**UML profile**_. This is the "language" of your own. Based on this profile you will design your _**transformator**_ (== the code that reads your UML model and generates some stuffs (Java class, XML files, etc.) based on your UML profile).
