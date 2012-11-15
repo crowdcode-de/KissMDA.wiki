@@ -17,5 +17,5 @@ We use following tools for the development of KissMDA.
 
 ## Maven Repository
 * We deploy our Maven artifacts into following repositories:
-  * [Sonatype OSS Maven Repository for Snapshots and Releases](https://oss.sonatype.org)
+  * [Sonatype OSS Maven Repository](https://oss.sonatype.org) for Snapshots and Releases
   * All release artifacts will also be synchronized to [Maven Central Repository](http://search.maven.org/)
