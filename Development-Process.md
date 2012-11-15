@@ -14,3 +14,8 @@ We use following tools for the development of KissMDA.
 
 ## Continuous Integration
 * [Continuous Integration with CloudBees Jenkins](https://buildhive.cloudbees.com/job/crowdcode-de/job/KissMDA/): we use BuildHive from CloudBees to build the code on Jenkins, very cool!
+
+## Maven Repository
+* We deploy our Maven artifacts into following repositories:
+  * [Sonatype OSS Maven Repository for Snapshots and Releases](https://oss.sonatype.org)
+  * All release artifacts will also be synchronized to [Maven Central Repository](http://search.maven.org/)
