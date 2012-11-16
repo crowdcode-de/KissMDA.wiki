@@ -13,7 +13,7 @@ We use following tools for the development of KissMDA.
 * Or you use one of the best UML tool available on the market [MagicDraw](http://www.nomagic.com/products/magicdraw.html). **Remember:** **UML is your code**, so it is very important! You are using Eclipse to work with your Java code, one of the best editor you can get to work with Java. So please don't save on the wrong area, you also need **the best editor for your UML!**
 
 ## Continuous Integration
-* [Continuous Integration with CloudBees Jenkins](https://buildhive.cloudbees.com/job/crowdcode-de/job/KissMDA/): we use BuildHive from CloudBees to build the code on Jenkins, very cool!
+* [Continuous Integration with CloudBees Jenkins](https://buildhive.cloudbees.com/job/crowdcode-de/job/KissMDA/): we use BuildHive from CloudBees to build the code on Jenkins, very cool!     
 Our current build status at BuildHive CloudBees: [![Build Status](https://buildhive.cloudbees.com/job/crowdcode-de/job/KissMDA/badge/icon)](https://buildhive.cloudbees.com/job/crowdcode-de/job/KissMDA/)
 
 ## Maven Repository
