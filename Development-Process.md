@@ -21,5 +21,5 @@ Our current build status at BuildHive CloudBees: [![Build Status](https://buildh
   * [Sonatype OSS Maven Repository](https://oss.sonatype.org) for Snapshots and Releases
   * All release artifacts will also be synchronized to [Maven Central Repository](http://search.maven.org/)
 
-## Maven KissMDA Parent Projects
+## Maven KissMDA Parent Project
 * This KissMDA projects depend on the [kissmda-parent](https://github.com/crowdcode-de/KissMDA/tree/master/kissmda-parent) project.
