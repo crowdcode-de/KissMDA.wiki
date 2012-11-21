@@ -22,4 +22,4 @@ Our current build status at BuildHive CloudBees: [![Build Status](https://buildh
   * All release artifacts will also be synchronized to [Maven Central Repository](http://search.maven.org/)
 
 ## Maven KissMDA Parent Projects
-* This KissMDA projects depend on the [KissMDA-Parents](https://github.com/crowdcode-de/KissMDA-Parents) projects.
+* This KissMDA projects depend on the [kissmda-parent](https://github.com/crowdcode-de/KissMDA/tree/master/kissmda-parent) project.
