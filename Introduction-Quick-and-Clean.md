@@ -1,4 +1,4 @@
-### Introduction to Application Developers: Quick and Clean in Three Minutes
+### Introduction for Application Developers: Quick and Clean in Three Minutes
 
 * You can create a Maven project based on KissMDA App Maven archetype: [kissmda-maven-app-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-app-archetype). Don't worry about all the Maven things you need because we put all the [[Maven KissMDA artifacts in Maven Central|http://goo.gl/nqM6P]]:
 
