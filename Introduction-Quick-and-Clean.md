@@ -15,12 +15,16 @@ mvn archetype:generate
 
 * At the moment we only support one cartridge: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java), which just simply generates the Java interfaces out of the Entity classes.
 
+* This model below will be created as a standard UML model:
+
+[[https://raw.github.com/crowdcode-de/KissMDA/master/app-examples/kissmda-app-test/src/main/docs/testapp-classdiagram.jpg]]
+
 * Run Maven on command line or use m2eclipse plugin in your Eclipse IDE:
 
 ```
 mvn clean package
 ```
 
-* This model below will be created as a standard UML model:
+* You will get all the interfaces of the UML model above generated.
 
-[[https://raw.github.com/crowdcode-de/KissMDA/master/app-examples/kissmda-app-test/src/main/docs/testapp-classdiagram.jpg]]
+* That's it! If you want to know the background, please check the longer version: [[Introduction for Application Developers|]].
