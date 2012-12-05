@@ -13,6 +13,8 @@ mvn archetype:generate
   -DprojectDescription="This is my first project with KissMDA"
 ```
 
+* At the moment we only support one cartridge: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java), which just simply generates the Java interfaces out of the Entity classes.
+
 * Run Maven on command line or use m2eclipse plugin in your Eclipse IDE:
 
 ```
