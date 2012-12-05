@@ -13,7 +13,7 @@ mvn archetype:generate
   -DprojectDescription="This is my first project with KissMDA"
 ```
 
-* Run Maven command:
+* Run Maven on command line or use m2eclipse plugin in your Eclipse IDE:
 
 ```
 mvn clean package
