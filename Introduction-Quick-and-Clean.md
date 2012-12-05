@@ -12,3 +12,9 @@ mvn archetype:generate
   -DprojectName="mytestapp"
   -DprojectDescription="This is my first project with KissMDA"
 ```
+
+* Run Maven command:
+
+```
+mvn clean package
+```
