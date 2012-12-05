@@ -27,4 +27,4 @@ mvn clean package
 
 * You will get all the interfaces of the UML model above being generated as Java interfaces.
 
-* That's it! If you want to know the background, please check the longer version: [[Introduction for Application Developers|Introduction-App-Developers]].
+* That's it! If you want to know the background, please check out our longer introduction version: [[Introduction for Application Developers|Introduction-App-Developers]].
