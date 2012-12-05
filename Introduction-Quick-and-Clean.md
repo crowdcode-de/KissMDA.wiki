@@ -1,6 +1,6 @@
 ### Introduction to Application Developers: Quick and Clean in Three Minutes
 
-* You create a Maven project based on KissMDA App Maven archetype: [kissmda-maven-app-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-app-archetype):
+* You create a Maven project based on KissMDA App Maven archetype: [kissmda-maven-app-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-app-archetype). Don't worry about all the Maven things you need because we put all the Maven artifacts in Maven Central:
 
 ```
 mvn archetype:generate 
@@ -18,3 +18,7 @@ mvn archetype:generate
 ```
 mvn clean package
 ```
+
+* This model below will be created as a standard UML model:
+
+[[https://raw.github.com/crowdcode-de/KissMDA/master/app-examples/kissmda-app-test/src/main/docs/testapp-classdiagram.jpg]]
