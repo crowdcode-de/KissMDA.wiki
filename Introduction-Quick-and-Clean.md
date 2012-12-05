@@ -25,6 +25,11 @@ mvn archetype:generate
 mvn clean package
 ```
 
-* You will get all the interfaces of the UML model above being generated as Java interfaces.
+* You will get all the interfaces of the UML model above being generated as Java interfaces under following directory:
+
+```
+target/generated-sources/java
+```
+
 
 * That's it! If you want to know the background, please check out our longer introduction version: [[Introduction for Application Developers|Introduction-App-Developers]].
