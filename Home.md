@@ -6,4 +6,4 @@ In this Wiki you will find all important documents about KissMDA project. At the
 * [[Development Process|Development-Process]]
 * [[Programming with Eclipse UML2 and JDT|Programming-with-Eclipse-UML2-and-JDT]]
 * [[KissMDA OSS Statistics at Ohloh.net|https://www.ohloh.net/p/kissmda]]
-* [[KissMDA Releases|Releases]]
+* [[Releases|Releases]]
