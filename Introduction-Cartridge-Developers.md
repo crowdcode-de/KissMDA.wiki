@@ -167,4 +167,4 @@ Here is an example of a JUnit test class: [InterfaceGeneratorTest.java](https://
 ```
 
 #### (7) Enjoy your coffee and the nice generated Java classes, XML files or all other artefacts!
-Yes, **this is the reality:** you only work with the best code editor ever: Java code editor with Eclipse!
+Yes, **this is the reality:** you only work with the best code editor ever: Java code editor with Eclipse or IntelliJ!
