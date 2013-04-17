@@ -51,11 +51,12 @@ As we see above, the class diagram is just very simple.
     public interface Person {
       public Integer calculateAge();
       public Boolean isInRetirement();
-      public void run();
+      public java.util.Date[] run(byte[] content);
+      public void changeLastAddress(de.crowdcode.kissmda.testapp.Address address,  Boolean isLastOne);
       public String getName();
       public void setName(String name);
-      public de.crowdcode.kissmda.testapp.Address getAddresses();
-      public void setAddresses(de.crowdcode.kissmda.testapp.Address addresses);
+      public java.util.Collection<de.crowdcode.kissmda.testapp.Address> getAddresses();
+      public void addAddresses(de.crowdcode.kissmda.testapp.Address address);
       public de.crowdcode.kissmda.testapp.components.Company getCompany();
       public void setCompany(de.crowdcode.kissmda.testapp.components.Company company);
     }
