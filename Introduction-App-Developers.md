@@ -97,7 +97,7 @@ public interface Company {
   public void setValue(double value);
   public java.util.Date getCreated();
   public void setCreated(java.util.Date created);
-  public de.crowdcode.kissmda.testapp.CompanyAttribute<String,Integer> getCompanyAttribute();
+  public de.crowdcode.kissmda.testapp.CompanyAttribute<String, Integer> getCompanyAttribute();
   public void setCompanyAttribute(de.crowdcode.kissmda.testapp.CompanyAttribute<String, Integer> companyAttribute);
 }
 ```
