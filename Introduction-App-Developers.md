@@ -69,7 +69,7 @@ package de.crowdcode.kissmda.testapp;
 public interface Address {
   public de.crowdcode.kissmda.testapp.Address getOldAddress();
   public java.util.Collection getOldAddresses();
-  public java.util.Collection getNewAddresses();
+  public java.util.Collection<String> getNewAddresses();
   public String getStreet();
   public void setStreet(String street);
   public de.crowdcode.kissmda.testapp.Person getPerson();
@@ -97,9 +97,21 @@ public interface Company {
   public void setValue(double value);
   public java.util.Date getCreated();
   public void setCreated(java.util.Date created);
+  public de.crowdcode.kissmda.testapp.CompanyAttribute<String,Integer> getCompanyAttribute();
+  public void setCompanyAttribute(de.crowdcode.kissmda.testapp.CompanyAttribute<String, Integer> companyAttribute);
 }
 ```
 
+* Here is our generated Java Interface code for the **CompanyAttribute Entity**:
+
+```
+package de.crowdcode.kissmda.testapp;
+public interface CompanyAttribute<T, E> {
+  public void add(T element1, E element2);
+  public String getName();
+  public void setName(String name);
+}
+```
 
 #### (5) We need to write the first Java implementations of the interfaces
 * Write the Java classes which implement the generated interfaces, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/java/de/crowdcode/kissmda/examples/apptest).
