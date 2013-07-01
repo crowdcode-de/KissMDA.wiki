@@ -113,6 +113,16 @@ public interface CompanyAttribute<T, E> {
 }
 ```
 
+* Here is our generated Java Interface code for the **AddressService Service**:
+
+```
+package de.crowdcode.kissmda.testapp;
+public interface AddressService {
+  public void createAddressFromPerson(  de.crowdcode.kissmda.testapp.Address address,  de.crowdcode.kissmda.testapp.Person person);
+}
+```
+
+
 #### (5) We need to write the first Java implementations of the interfaces
 * Write the Java classes which implement the generated interfaces, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/java/de/crowdcode/kissmda/examples/apptest).
 
