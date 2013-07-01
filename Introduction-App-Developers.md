@@ -65,62 +65,63 @@ As we see above, the class diagram is just very simple.
 * Here is our generated Java Interface code for the **Address Entity**:
 
 ```
-package de.crowdcode.kissmda.testapp;
-public interface Address {
-  public de.crowdcode.kissmda.testapp.Address getOldAddress();
-  public java.util.Collection getOldAddresses();
-  public java.util.Collection<String> getNewAddresses();
-  public String getStreet();
-  public void setStreet(String street);
-  public de.crowdcode.kissmda.testapp.Person getPerson();
-  public void setPerson(de.crowdcode.kissmda.testapp.Person person);
-  public de.crowdcode.kissmda.testapp.AddressType getAddressType();
-  public void setAddressType(de.crowdcode.kissmda.testapp.AddressType addressType);
-}
+    package de.crowdcode.kissmda.testapp;
+    public interface Address {
+      public de.crowdcode.kissmda.testapp.Address getOldAddress();
+      public java.util.Collection getOldAddresses();
+      public java.util.Collection<String> getNewAddresses();
+      public String getStreet();
+      public void setStreet(String street);
+      public de.crowdcode.kissmda.testapp.Person getPerson();
+      public void setPerson(de.crowdcode.kissmda.testapp.Person person);
+      public de.crowdcode.kissmda.testapp.AddressType getAddressType();
+      public void setAddressType(de.crowdcode.kissmda.testapp.AddressType addressType);
+    }
 ```
 
 * Here is our generated Java Enumeration for the **AddressType Enumeration**:
 
 ```
-package de.crowdcode.kissmda.testapp;
-public enum AddressType {HOME, OFFICE}
+    package de.crowdcode.kissmda.testapp;
+    public enum AddressType {HOME, OFFICE}
 ```
 
 * Here is our generated Java Interface code for the **AddressService Service**:
 
 ```
-package de.crowdcode.kissmda.testapp;
-public interface AddressService {
-  public void createAddressFromPerson(de.crowdcode.kissmda.testapp.Address address,
-    de.crowdcode.kissmda.testapp.Person person);
-}
+    package de.crowdcode.kissmda.testapp;
+    public interface AddressService {
+      public void createAddressFromPerson(de.crowdcode.kissmda.testapp.Address address,
+        de.crowdcode.kissmda.testapp.Person person);
+    }
 ```
 
 * Here is our generated Java Interface code for the **Company Entity**:
 
 ```
-package de.crowdcode.kissmda.testapp.components;
-public interface Company {
-  public String getName();
-  public void setName(String name);
-  public double getValue();
-  public void setValue(double value);
-  public java.util.Date getCreated();
-  public void setCreated(java.util.Date created);
-  public de.crowdcode.kissmda.testapp.CompanyAttribute<String, Integer> getCompanyAttribute();
-  public void setCompanyAttribute(de.crowdcode.kissmda.testapp.CompanyAttribute<String, Integer> companyAttribute);
-}
+    package de.crowdcode.kissmda.testapp.components;
+    public interface Company {
+      public String getName();
+      public void setName(String name);
+      public double getValue();
+      public void setValue(double value);
+      public java.util.Date getCreated();
+      public void setCreated(java.util.Date created);
+      public de.crowdcode.kissmda.testapp.CompanyAttribute<String, Integer> getCompanyAttribute();
+      public void setCompanyAttribute(de.crowdcode.kissmda.testapp.CompanyAttribute<String, Integer>   
+        companyAttribute);
+    }
 ```
 
 * Here is our generated Java Interface code for the **CompanyAttribute Entity**:
 
 ```
-package de.crowdcode.kissmda.testapp;
-public interface CompanyAttribute<T, E> {
-  public void add(T element1, E element2);
-  public String getName();
-  public void setName(String name);
-}
+    package de.crowdcode.kissmda.testapp;
+    public interface CompanyAttribute<T, E> {
+      public void add(T element1, E element2);
+      public String getName();
+      public void setName(String name);
+    }
 ```
 
 
