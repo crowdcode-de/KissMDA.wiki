@@ -86,6 +86,16 @@ package de.crowdcode.kissmda.testapp;
 public enum AddressType {HOME, OFFICE}
 ```
 
+* Here is our generated Java Interface code for the **AddressService Service**:
+
+```
+package de.crowdcode.kissmda.testapp;
+public interface AddressService {
+  public void createAddressFromPerson(de.crowdcode.kissmda.testapp.Address address,
+    de.crowdcode.kissmda.testapp.Person person);
+}
+```
+
 * Here is our generated Java Interface code for the **Company Entity**:
 
 ```
@@ -110,15 +120,6 @@ public interface CompanyAttribute<T, E> {
   public void add(T element1, E element2);
   public String getName();
   public void setName(String name);
-}
-```
-
-* Here is our generated Java Interface code for the **AddressService Service**:
-
-```
-package de.crowdcode.kissmda.testapp;
-public interface AddressService {
-  public void createAddressFromPerson(  de.crowdcode.kissmda.testapp.Address address,  de.crowdcode.kissmda.testapp.Person person);
 }
 ```
 
