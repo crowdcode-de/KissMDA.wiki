@@ -96,6 +96,22 @@ As we see above, the class diagram is just very simple.
     }
 ```
 
+* Here is our generated Java Interface code for the **PrivateAddressService Service**:
+
+```
+    package de.crowdcode.kissmda.testapp;
+    public interface PrivateAddressService extends de.crowdcode.kissmda.testapp.AddressService {
+      public void createPrivateAddressFromPerson(de.crowdcode.kissmda.testapp.Address privateAddress,
+        de.crowdcode.kissmda.testapp.Person person);
+      public de.crowdcode.kissmda.testapp.components.Company getPrivateCompanyByPerson(
+        de.crowdcode.kissmda.testapp.Person person, 
+        de.crowdcode.kissmda.testapp.PrivateCompany privateCompany);
+      public void createAddressFromPerson(de.crowdcode.kissmda.testapp.Address address, 
+        de.crowdcode.kissmda.testapp.Person person);
+}
+
+```
+
 * Here is our generated Java Interface code for the **Company Entity**:
 
 ```
@@ -112,6 +128,18 @@ As we see above, the class diagram is just very simple.
         companyAttribute);
     }
 ```
+
+* Here is our generated Java Interface code for the **PrivateCompany Entity**:
+
+```
+    package de.crowdcode.kissmda.testapp;
+    public interface PrivateCompany extends de.crowdcode.kissmda.testapp.components.Company {
+      public Integer calculateRevenue();
+      public String getOwner();
+      public void setOwner(String owner);
+    }
+```
+
 
 * Here is our generated Java Interface code for the **CompanyAttribute Entity**:
 
