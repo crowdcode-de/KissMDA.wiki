@@ -144,7 +144,7 @@ As we see above, the class diagram is just very simple.
 * Here is our generated Java Interface code for the **CompanyAttribute Entity**:
 
 ```
-    package de.crowdcode.kissmda.testapp;
+    package de.crowdcode.kissmda.testapp.components;
     public interface CompanyAttribute<T, E> {
       public void add(T element1, E element2);
       public String getName();
