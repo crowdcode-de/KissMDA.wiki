@@ -100,7 +100,7 @@ As we see above, the class diagram is just very simple.
 
 ```
     package de.crowdcode.kissmda.testapp;
-    public interface PrivateAddressService **extends** de.crowdcode.kissmda.testapp.AddressService {
+    public interface PrivateAddressService extends de.crowdcode.kissmda.testapp.AddressService {
       public void createPrivateAddressFromPerson(de.crowdcode.kissmda.testapp.Address privateAddress,
         de.crowdcode.kissmda.testapp.Person person);
       public de.crowdcode.kissmda.testapp.components.Company getPrivateCompanyByPerson(
@@ -133,7 +133,7 @@ As we see above, the class diagram is just very simple.
 
 ```
     package de.crowdcode.kissmda.testapp;
-    public interface PrivateCompany **extends** de.crowdcode.kissmda.testapp.components.Company {
+    public interface PrivateCompany extends de.crowdcode.kissmda.testapp.components.Company {
       public Integer calculateRevenue();
       public String getOwner();
       public void setOwner(String owner);
