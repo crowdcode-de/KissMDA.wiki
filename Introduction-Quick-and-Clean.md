@@ -13,7 +13,7 @@ mvn archetype:generate
   -DprojectDescription="This is my first project with KissMDA"
 ```
 
-* At the moment we only support one cartridge: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java), which just simply generates the Java interfaces out of the Entity classes.
+* At the moment we only support one cartridge: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java), which just simply generates the Java interfaces out of the Entity and Service classes.
 
 * This model below will be created as a standard UML model:
 
