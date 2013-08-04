@@ -106,8 +106,6 @@ As we see above, the class diagram is just very simple.
       public de.crowdcode.kissmda.testapp.components.Company getPrivateCompanyByPerson(
         de.crowdcode.kissmda.testapp.Person person, 
         de.crowdcode.kissmda.testapp.PrivateCompany privateCompany);
-      public void createAddressFromPerson(de.crowdcode.kissmda.testapp.Address address, 
-        de.crowdcode.kissmda.testapp.Person person);
     }
 
 ```
