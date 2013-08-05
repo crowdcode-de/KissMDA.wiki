@@ -83,7 +83,9 @@ As we see above, the class diagram is just very simple.
 
 ```
     package de.crowdcode.kissmda.testapp;
-    public enum AddressType {HOME, OFFICE}
+    public enum AddressType {
+      HOME, OFFICE
+    }
 ```
 
 * Here is our generated Java Interface code for the **AddressService Service**:
