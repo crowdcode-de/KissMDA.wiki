@@ -94,7 +94,9 @@ As we see above, the class diagram is just very simple.
     package de.crowdcode.kissmda.testapp;
     public interface AddressService {
       void createAddressFromPerson(de.crowdcode.kissmda.testapp.Address address,
-        de.crowdcode.kissmda.testapp.Person person);
+        de.crowdcode.kissmda.testapp.Person person) throws 
+          de.crowdcode.kissmda.testapp.exceptions.CreateAddressException, 
+          de.crowdcode.kissmda.testapp.exceptions.CreatePersonException;
     }
 ```
 
