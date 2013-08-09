@@ -155,6 +155,27 @@ As we see above, the class diagram is just very simple.
     }
 ```
 
+* Here are our generated Exception Classes code for **CreateException, CreateAddressException, CreatePersonException and FinderException**:
+
+```
+    package de.crowdcode.kissmda.testapp.exceptions;
+    public class CreateException extends Exception {
+      private static final long serialVersionUID = 1L;
+      public CreateException() {
+      }
+      public CreateException(Throwable cause) {
+        super(cause);
+      }
+      public CreateException(String message) {
+        super(message);
+      }
+      public CreateException(String message, Throwable cause) {
+        super(message,cause);
+      }
+    }
+
+```
+
 
 #### (5) We need to write the first Java implementations of the interfaces
 * Write the Java classes which implement the generated interfaces, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/main/java/de/crowdcode/kissmda/examples/apptest).
