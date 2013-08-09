@@ -109,7 +109,8 @@ As we see above, the class diagram is just very simple.
         de.crowdcode.kissmda.testapp.Person person);
       de.crowdcode.kissmda.testapp.components.Company getPrivateCompanyByPerson(
         de.crowdcode.kissmda.testapp.Person person, 
-        de.crowdcode.kissmda.testapp.PrivateCompany privateCompany);
+        de.crowdcode.kissmda.testapp.PrivateCompany privateCompany) throws
+          de.crowdcode.kissmda.testapp.exceptions.FinderException;
     }
 
 ```
