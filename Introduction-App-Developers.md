@@ -209,6 +209,23 @@ As we see above, the class diagram is just very simple.
       }
     }
 ```
+```
+    package de.crowdcode.kissmda.testapp.exceptions;
+    public class FinderException extends RuntimeException {
+      private static final long serialVersionUID = 1L;
+      public FinderException() {
+      }
+      public FinderException(Throwable cause) {
+        super(cause);
+      }
+      public FinderException(String message) {
+        super(message);
+      }
+      public FinderException(String message, Throwable cause) {
+        super(message, cause);
+      }
+    }
+```
 
 
 
