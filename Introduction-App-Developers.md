@@ -108,8 +108,7 @@ As we see above, the class diagram is just very simple.
       void createPrivateAddressFromPerson(de.crowdcode.kissmda.testapp.Address privateAddress,
         de.crowdcode.kissmda.testapp.Person person);
       de.crowdcode.kissmda.testapp.components.Company getPrivateCompanyByPerson(
-        de.crowdcode.kissmda.testapp.Person person, 
-        de.crowdcode.kissmda.testapp.PrivateCompany privateCompany) throws
+        de.crowdcode.kissmda.testapp.Person person, de.crowdcode.kissmda.testapp.PrivateCompany privateCompany) throws
           de.crowdcode.kissmda.testapp.exceptions.FinderException;
     }
 
