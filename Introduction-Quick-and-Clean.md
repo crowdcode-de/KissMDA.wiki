@@ -6,7 +6,7 @@
 mvn archetype:generate 
   -DarchetypeGroupId=de.crowdcode.kissmda.maven 
   -DarchetypeArtifactId=kissmda-maven-app-archetype 
-  -DarchetypeVersion=1.0.0 
+  -DarchetypeVersion=[Version Number] 
   -DgroupId="com.mytest" 
   -DartifactId="mytestapp"
   -DprojectName="mytestapp"
