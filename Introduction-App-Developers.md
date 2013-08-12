@@ -44,7 +44,7 @@ As we see above, the class diagram is just very simple.
 * Just use **mvn generate-sources** to generate the codes.
 * Don't forget this: **never ever** put the generated files into the versioning system (Git, SVN)!
 * In Maven we have "target" directory. Our generated Java source codes can be found in this standard Maven directory: **target/generated-sources/java**.
-* We also generate all the UML documentation to each class, property and method as Javadoc elements. For the sake of clarity we don't show all the Javadocs in the files generated below.
+* We also generate all the UML documentation to each class, property and method as **Javadoc** elements. For the sake of clarity we don't show the Javadocs in the files generated below.
 * Here is our generated Java Interface code for the **Person Entity**:
 
 ```
