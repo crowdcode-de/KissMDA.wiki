@@ -20,11 +20,11 @@
 * Yes, here we are: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test). This app uses following cartridge: [kissmda-cartridges-simple-java](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-cartridges-simple-java)
 
 ### Simple Application "kissmda-app-test" using "kissmda-cartridges-simple-java"
-The simple application "kissmda-app-test" consists of just three Entity and one Service classes:
+The simple application "kissmda-app-test" consists of just Entity, Service and Exception classes:
 
 [[https://raw.github.com/crowdcode-de/KissMDA/master/app-examples/kissmda-app-test/src/main/docs/testapp-classdiagram.jpg]]
 
-From these Entity and Service classes we just want to generate the Java interfaces. What should we do? Let's take a fast look at our _**Seven Steps to Heaven**_!
+From these classes we just want to generate the Java interfaces. What should we do? Let's take a fast look at our _**Seven Steps to Heaven**_!
 
 #### (1) We need a Maven project
 Yes, this is the first step we need to make and here is an example Maven project: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test). To create a new Maven app project we can use the Maven archetype: [kissmda-maven-app-archetype](https://github.com/crowdcode-de/KissMDA/tree/master/maven/kissmda-maven-app-archetype).
