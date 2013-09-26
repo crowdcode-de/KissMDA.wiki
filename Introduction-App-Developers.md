@@ -60,6 +60,8 @@ As we see above, the class diagram is just very simple.
       void addAddresses(de.crowdcode.kissmda.testapp.Address address);
       de.crowdcode.kissmda.testapp.components.Company getCompany();
       void setCompany(de.crowdcode.kissmda.testapp.components.Company company);
+      java.util.Set<de.crowdcode.kissmda.testapp.Address> getNewAddresses();
+      void addNewAddresses(de.crowdcode.kissmda.testapp.Address newAddress);
     }
 ```
 
@@ -77,6 +79,8 @@ As we see above, the class diagram is just very simple.
       void setPerson(de.crowdcode.kissmda.testapp.Person person);
       de.crowdcode.kissmda.testapp.AddressType getAddressType();
       void setAddressType(de.crowdcode.kissmda.testapp.AddressType addressType);
+      java.util.SortedSet<de.crowdcode.kissmda.testapp.Person> getNewPersons();
+      void addNewPersons(de.crowdcode.kissmda.testapp.Person newPerson);
     }
 ```
 
