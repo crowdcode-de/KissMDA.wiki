@@ -82,7 +82,9 @@ As we see above, the class diagram is just very simple.
       de.crowdcode.kissmda.testapp.AddressType getAddressType();
       void setAddressType(de.crowdcode.kissmda.testapp.AddressType addressType);
       java.util.SortedSet<de.crowdcode.kissmda.testapp.Person> getNewPersons();
-      void addNewPersons(de.crowdcode.kissmda.testapp.Person newPerson);      
+      void addNewPersons(de.crowdcode.kissmda.testapp.Person newPerson);
+      boolean isOld();
+      void setOld(boolean old);      
     }
 ```
 
