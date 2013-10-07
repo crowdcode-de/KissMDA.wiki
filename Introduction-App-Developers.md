@@ -110,7 +110,7 @@ As we see above, the class diagram is just very simple.
         this.type = type;
       }
       public Integer getType() {
-	return type;
+        return type;
       }
     }
 ```
