@@ -84,7 +84,18 @@ As we see above, the class diagram is just very simple.
       java.util.SortedSet<de.crowdcode.kissmda.testapp.Person> getNewPersons();
       void addNewPersons(de.crowdcode.kissmda.testapp.Person newPerson);
       boolean isOld();
-      void setOld(boolean old);      
+      void setOld(boolean old);
+      de.crowdcode.kissmda.testapp.AddressSimpleType getAddressSimpleType();
+      void setAddressSimpleType(de.crowdcode.kissmda.testapp.AddressSimpleType addressSimpleType);      
+    }
+```
+
+* Here is our generated Java Enumeration for the **AddressSimpleType Enumeration**:
+
+```
+    package de.crowdcode.kissmda.testapp;
+    public enum AddressSimpleType {
+      HOME, OFFICE, UNDEFINED
     }
 ```
 
@@ -93,7 +104,14 @@ As we see above, the class diagram is just very simple.
 ```
     package de.crowdcode.kissmda.testapp;
     public enum AddressType {
-      HOME, OFFICE
+      HOME(1), OFFICE(2);
+      Integer type;
+      private AddressType(Integer type) {
+        this.type = type;
+      }
+      public Integer getType() {
+	return type;
+      }
     }
 ```
 
