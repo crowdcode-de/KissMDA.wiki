@@ -1,0 +1,1 @@
+* [[All closed issues for 1.4.0|https://github.com/crowdcode-de/KissMDA/issues?milestone=7&state=closed]]
