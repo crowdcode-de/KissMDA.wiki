@@ -54,6 +54,7 @@ As we see above, the class diagram is just very simple.
       Boolean isInRetirement();
       java.util.Date[] run(byte[] content);
       void changeLastAddress(de.crowdcode.kissmda.testapp.Address address,  Boolean isLastOne);
+      java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> calculateOldCompanies();
       String getName();
       void setName(String name);
       java.util.Collection<de.crowdcode.kissmda.testapp.Address> getAddresses();
