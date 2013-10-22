@@ -64,7 +64,6 @@ As we see above, the class diagram is just very simple.
       void addNewAddresses(de.crowdcode.kissmda.testapp.Address newAddress);
       String getNickname();
       java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> getHiddenCompanies();
-      Boolean isInRetirement();
       java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> getOldCompanies();
     }
 ```
