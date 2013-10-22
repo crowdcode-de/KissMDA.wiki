@@ -64,6 +64,8 @@ As we see above, the class diagram is just very simple.
       void addNewAddresses(de.crowdcode.kissmda.testapp.Address newAddress);
       String getNickname();
       java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> getHiddenCompanies();
+      Boolean isInRetirement();
+      java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> getOldCompanies();
     }
 ```
 
@@ -158,6 +160,8 @@ As we see above, the class diagram is just very simple.
       void setCompanyAttribute(de.crowdcode.kissmda.testapp.CompanyAttribute<String, Integer>   
         companyAttribute);
       de.crowdcode.kissmda.testapp.Person getVirtualPerson();
+      java.util.Collection<de.crowdcode.kissmda.testapp.Person> getOldPersons();
+      void setOldPersons(java.util.Collection<de.crowdcode.kissmda.testapp.Person> oldPersons);
     }
 ```
 
