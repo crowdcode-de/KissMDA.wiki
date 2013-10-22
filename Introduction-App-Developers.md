@@ -150,6 +150,9 @@ As we see above, the class diagram is just very simple.
     package de.crowdcode.kissmda.testapp.components;
     public interface Company {
       <T> void defineCompany(java.util.Collection<T> owners, T owner);
+      java.util.Collection<de.crowdcode.kissmda.testapp.components.Company>
+        calculateCompanies(java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> companies,
+        java.util.Collection<de.crowdcode.kissmda.testapp.Person> persons);
       String getName();
       void setName(String name);
       double getValue();
