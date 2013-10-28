@@ -10,7 +10,7 @@ extend your cartridge. For example you are doing a JPA cartridge and you want to
 * To be able to offer extensions you just simply add an Event to your cartridge and trigger this in the right place.
 * As a Cartridge Extension Developer you just need to register some handlers which will be called if the correct events are triggered.
 * Important to remember Extension is just a normal KissMDA Cartridge. You also be able to write your own cartridge and the same time:
-   * offer some extensions for other cartridges or
+   * offer some extensions for other cartridges or    
    * handles and reacts to some events which are published by other cartridges.
 
 
