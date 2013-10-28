@@ -12,7 +12,7 @@ extend your cartridge. For example you are doing a JPA cartridge and you want to
 * Important to remember Extension is just a normal KissMDA Cartridge. You will be able to write your own cartridge and the same time:
   * offer some extensions for other cartridges (= _**Events published**_) or    
   * handles and reacts to some events which are published by other cartridges (= _**Events handled**_).
-* To use them in your application in a matter of configuring the KissMDA Maven plugin:
+* To use them in your application is a matter of configuring the KissMDA Maven plugin:
   * The order is important, you have to register the handlers before the events are triggered. In this
 example below we register _ExtensionExamplesTransformer_ (number == 1) first, since it will register some handlers which react to the events triggered by the second Cartridge _SimpleJavaTransformer_ (number == 2).
 
