@@ -14,7 +14,7 @@ extend your cartridge. For example you are doing a JPA cartridge and you want to
   * handles and reacts to some events which are published by other cartridges (= _**Events handled**_).
 * To use them in your application in a matter of configuring the KissMDA Maven plugin:
   * The order is important, you have to register the handlers before the events are triggered. In this
-example below we register _ExtensionExamplesTransformer_ first, since it will register some handlers which react to the events triggered by the second Cartridge _SimpleJavaTransformer_.
+example below we register _ExtensionExamplesTransformer_ (number == 1) first, since it will register some handlers which react to the events triggered by the second Cartridge _SimpleJavaTransformer_ (number == 2).
 
 ```
 ...
