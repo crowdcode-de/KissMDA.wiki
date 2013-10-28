@@ -11,9 +11,9 @@
 * That's it. 
 * Don't forget to unit test and integration test your codes.
 * Important to remember: 
-   * Your _**UML model is your source code**_, so handle it with care!
-   * Your _**UML model is the first class citizen in your project**_, so use execellent tools to work with them!
-   * Never commit generated codes and files into your versioning system! _**Only commit the real source codes!**_
+  * Your _**UML model is your source code**_, so handle it with care!
+  * Your _**UML model is the first class citizen in your project**_, so use execellent tools to work with them!
+  * Never commit generated codes and files into your versioning system! _**Only commit the real source codes!**_
 
 
 ### Do we have an example of an application which powered by KissMDA?
