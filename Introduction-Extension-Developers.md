@@ -86,4 +86,4 @@ public class ExtensionExamplesTransformer implements Transformer {
 ...
 ```
 
-* Here is the application which uses the extensions: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test). Take a look at the _pom.xml_ file which is already explained above.
+* Here is the application which uses the extensions: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test). Take a look at the _[pom.xml](https://github.com/crowdcode-de/KissMDA/blob/master/app-examples/kissmda-app-test/pom.xml)_ file which is already explained above.
