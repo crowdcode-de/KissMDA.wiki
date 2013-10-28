@@ -14,6 +14,6 @@ extend your cartridge. For example you are doing a JPA cartridge and you want to
   * handles and reacts to some events which are published by other cartridges.
 
 
-### Do we have an example of a extension which powered by KissMDA?
+### Do we have an example of extensions which powered by KissMDA?
 
 * Yes, here we are: [kissmda-extensions-examples](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-extensions-examples)
