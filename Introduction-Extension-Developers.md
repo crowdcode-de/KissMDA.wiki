@@ -12,6 +12,32 @@ extend your cartridge. For example you are doing a JPA cartridge and you want to
 * Important to remember Extension is just a normal KissMDA Cartridge. You will be able to write your own cartridge and the same time:
   * offer some extensions for other cartridges (= _**Events published**_) or    
   * handles and reacts to some events which are published by other cartridges (= _**Events handled**_).
+* To use them in your application in a matter of configuring the KissMDA Maven plugin:
+
+```
+...
+<configuration>
+                                        <!-- You have to choose between transformerScanPackageNames and transformerNameWithOrders 
+                                                If you put both the transformerNameWithOrders wins -->
+                                        <transformerScanPackageNames>
+                                                <!-- You get all the transformers under this package name -->
+                                                <transformerScanPackageName>de.crowdcode.kissmda.cartridges</transformerScanPackageName>
+                                        </transformerScanPackageNames>
+                                        <!-- We put both, so this transformerNameWithOrders wins -->
+                                        <transformerNameWithOrders>
+                                                <!-- You put the transformers with order -->
+                                                <transformerNameWithOrder>
+                                                        1:de.crowdcode.kissmda.cartridges.extensions.ExtensionExamplesTransformer
+                                                </transformerNameWithOrder>
+                                                <transformerNameWithOrder>
+                                                        2:de.crowdcode.kissmda.cartridges.simplejava.SimpleJavaTransformer
+                                                </transformerNameWithOrder>
+                                        </transformerNameWithOrders>
+                                        <modelFile>src/main/resources/model/emf/test-uml.uml</modelFile>
+                                        <loggingLevel>SEVERE</loggingLevel>
+                                </configuration>
+...
+```
 
 
 ### Do we have an example of extensions which powered by KissMDA?
