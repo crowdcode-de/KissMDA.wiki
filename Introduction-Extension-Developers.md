@@ -40,21 +40,36 @@ example below we register _ExtensionExamplesTransformer_ (number == 1) first, si
 * Yes, here we are: [kissmda-extensions-examples](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-extensions-examples)
 
 ```
+public class TypesExtensionHandler {
+    @Inject
+    private DataTypeUtils datatypeUtils;
 
-  @Inject
-  private EventBus eventBus;
-  @Inject
-  private TypesExtensionHandler typesExtensionHandler;
+    @Subscribe
+    public void onJavaTypeCodesCreated(JavaTypeCodesCreatedEvent event) {
+        Map<String, String> javaTypeCodes = event.getJavaTypeCodes();
+        javaTypeCodes.put("test", "de.test.Test");
+        // Now check the real content of datatypeUtils
+        logger.log(Level.SEVERE, "Java types real content " + datatypeUtils.getJavaTypes());
+    }
+}
+
 ...
-        private void registerHandlers() {
-                eventBus.register(typesExtensionHandler);
-        }
 
-        public void transform(Context context) throws TransformerException {
-                // Register event handlers
-                registerHandlers();
-        }
+public class ExtensionExamplesTransformer implements Transformer {
+    @Inject
+    private EventBus eventBus;
+    @Inject
+    private TypesExtensionHandler typesExtensionHandler;
+...
+    private void registerHandlers() {
+        eventBus.register(typesExtensionHandler);
+    }
 
+    public void transform(Context context) throws TransformerException {
+        // Register event handlers
+        registerHandlers();
+    }
+}
 ```
 
 * Here is the application which uses the extensions: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test)
