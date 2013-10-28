@@ -78,11 +78,11 @@ public class ExtensionExamplesTransformer implements Transformer {
 
 ```
 ...
-  @Inject
-  private EventBus eventBus;
+    @Inject
+    private EventBus eventBus;
 
 ...
-    // Publish an event to the bus
-    eventBus.post(new PrimitiveTypeCodesCreatedEvent(primitiveTypeCodes));
+        // Publish an event to the bus
+        eventBus.post(new PrimitiveTypeCodesCreatedEvent(primitiveTypeCodes));
 ...
 ```
