@@ -49,6 +49,7 @@ public class TypesExtensionHandler {
         Map<String, String> javaTypeCodes = event.getJavaTypeCodes();
         javaTypeCodes.put("test", "de.test.Test");
         // Now check the real content of datatypeUtils
+        // This must be the same as the javaTypeCodes above!
         logger.log(Level.SEVERE, "Java types real content " + datatypeUtils.getJavaTypes());
     }
 }
