@@ -6,10 +6,10 @@ extend your cartridge. For example you are doing a JPA cartridge and you want to
 
 ### What are your steps to create extensions for a cartrige in KissMDA?
 
-* KissMDA Core offers an *Event Bus* running as singleton already instantiated in the core framework. 
-* To be able to offer extensions you just simply add an Event to your cartridge and trigger this in the right place.
-* As a Cartridge Extension Developer you just need to register some handlers which will be called if the correct events are triggered.
-* Important to remember Extension is just a normal KissMDA Cartridge. You also be able to write your own cartridge and the same time:
+* KissMDA Core offers an **Event Bus** running as singleton already instantiated in the core framework ([CoreModule](https://github.com/crowdcode-de/KissMDA/blob/master/core/kissmda-core/src/main/java/de/crowdcode/kissmda/core/CoreModule.java)). 
+* To be able to offer extensions you just simply add an Event to your cartridge, trigger this in the right place and publish it into the Event Bus.
+* As a Cartridge Extension Developer you just need to register some handlers into the Event Bus which will be called if the corresponding events are triggered.
+* Important to remember Extension is just a normal KissMDA Cartridge. You will be able to write your own cartridge and the same time:
   * offer some extensions for other cartridges or    
   * handles and reacts to some events which are published by other cartridges.
 
