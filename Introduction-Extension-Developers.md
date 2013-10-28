@@ -17,25 +17,18 @@ extend your cartridge. For example you are doing a JPA cartridge and you want to
 ```
 ...
 <configuration>
-                                        <!-- You have to choose between transformerScanPackageNames and transformerNameWithOrders 
-                                                If you put both the transformerNameWithOrders wins -->
-                                        <transformerScanPackageNames>
-                                                <!-- You get all the transformers under this package name -->
-                                                <transformerScanPackageName>de.crowdcode.kissmda.cartridges</transformerScanPackageName>
-                                        </transformerScanPackageNames>
-                                        <!-- We put both, so this transformerNameWithOrders wins -->
-                                        <transformerNameWithOrders>
-                                                <!-- You put the transformers with order -->
-                                                <transformerNameWithOrder>
-                                                        1:de.crowdcode.kissmda.cartridges.extensions.ExtensionExamplesTransformer
-                                                </transformerNameWithOrder>
-                                                <transformerNameWithOrder>
-                                                        2:de.crowdcode.kissmda.cartridges.simplejava.SimpleJavaTransformer
-                                                </transformerNameWithOrder>
-                                        </transformerNameWithOrders>
-                                        <modelFile>src/main/resources/model/emf/test-uml.uml</modelFile>
-                                        <loggingLevel>SEVERE</loggingLevel>
-                                </configuration>
+  <transformerNameWithOrders>
+    <!-- You put the transformers with order -->
+    <transformerNameWithOrder>
+      1:de.crowdcode.kissmda.cartridges.extensions.ExtensionExamplesTransformer
+    </transformerNameWithOrder>
+    <transformerNameWithOrder>
+      2:de.crowdcode.kissmda.cartridges.simplejava.SimpleJavaTransformer
+    </transformerNameWithOrder>
+  </transformerNameWithOrders>
+  <modelFile>src/main/resources/model/emf/test-uml.uml</modelFile>
+  <loggingLevel>SEVERE</loggingLevel>
+</configuration>
 ...
 ```
 
