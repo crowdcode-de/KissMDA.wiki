@@ -78,7 +78,8 @@ public class SimpleJavaTransformer implements Transformer {
 				for (Stereotype stereotype : stereotypes) {
 					if (stereotype.getName().equals(STEREOTYPE_SOURCEDIRECTORY)) {
 						// From this SourceDirectory we can work...
-						org.eclipse.uml2.uml.Package packagez = (org.eclipse.uml2.uml.Package) element;
+						org.eclipse.uml2.uml.Package packagez =
+                                                     (org.eclipse.uml2.uml.Package) element;
 						sourceDirectoryPackageName = packagez.getName();
 						logger.info("SourceDirectory package name: "
 								+ sourceDirectoryPackageName);
