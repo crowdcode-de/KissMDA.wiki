@@ -81,7 +81,7 @@ public class ExtensionExamplesTransformer implements Transformer {
 
 ...
         // Publish an event to the bus
-        eventBus.post(new PrimitiveTypeCodesCreatedEvent(primitiveTypeCodes));
+        eventBus.post(new JavaTypeCodesCreatedEvent(javaTypes));
 ...
 ```
 
