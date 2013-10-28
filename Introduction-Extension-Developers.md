@@ -72,9 +72,7 @@ public class ExtensionExamplesTransformer implements Transformer {
 }
 ```
 
-* Here is the application which uses the extensions: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test)
-
-* And this is where the events are triggered: [KissMDA Core DataTypeUtils.java](https://github.com/crowdcode-de/KissMDA/blob/master/core/kissmda-core/src/main/java/de/crowdcode/kissmda/core/jdt/DataTypeUtils.java)
+* This is where the events are triggered: [KissMDA Core DataTypeUtils.java](https://github.com/crowdcode-de/KissMDA/blob/master/core/kissmda-core/src/main/java/de/crowdcode/kissmda/core/jdt/DataTypeUtils.java)
 
 ```
 ...
@@ -86,3 +84,5 @@ public class ExtensionExamplesTransformer implements Transformer {
         eventBus.post(new PrimitiveTypeCodesCreatedEvent(primitiveTypeCodes));
 ...
 ```
+
+* Here is the application which uses the extensions: [kissmda-app-test](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test)
