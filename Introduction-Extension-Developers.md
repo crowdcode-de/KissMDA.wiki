@@ -2,3 +2,10 @@
 
 * You are a cartridge developer and at the same time you want to offer all other cartridge developers a way to 
 extend your cartridge. For example you are doing a JPA cartridge and you want to offer to all other cartridge developers to extend your JPA cartridge by adding JPA provider - Hibernate, OpenJPA or EclipseLink - specific extensions.
+
+
+### What are your steps to create extensions for a cartrige in KissMDA?
+
+* KissMDA Core offers an *Event Bus* running as singleton already instantiated in the core framework. 
+* To be able to offer extensions you just simply add an Event to your cartridge and trigger this in the right place.
+* As a Cartridge Extension Developer you just need to register some handlers which will be called if the correct events are triggered.
