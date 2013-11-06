@@ -165,6 +165,8 @@ As we see above, the class diagram is just very simple.
       de.crowdcode.kissmda.testapp.Person getVirtualPerson();
       java.util.Collection<de.crowdcode.kissmda.testapp.Person> getOldPersons();
       void setOldPersons(java.util.Collection<de.crowdcode.kissmda.testapp.Person> oldPersons);
+      de.crowdcode.kissmda.testapp.HeadquarterOffice getHeadquarterOffice();
+      void setHeadquarterOffice(de.crowdcode.kissmda.testapp.HeadquarterOffice headquarterOffice);
     }
 ```
 
