@@ -58,11 +58,11 @@ As we see above, the class diagram is just very simple.
       String getName();
       void setName(String name);
       java.util.Collection<de.crowdcode.kissmda.testapp.Address> getAddresses();
-      void addAddresses(de.crowdcode.kissmda.testapp.Address address);
+      void addAddress(de.crowdcode.kissmda.testapp.Address address);
       de.crowdcode.kissmda.testapp.components.Company getCompany();
       void setCompany(de.crowdcode.kissmda.testapp.components.Company company);
       java.util.Set<de.crowdcode.kissmda.testapp.Address> getNewAddresses();
-      void addNewAddresses(de.crowdcode.kissmda.testapp.Address newAddress);
+      void addNewAddress(de.crowdcode.kissmda.testapp.Address newAddress);
       String getNickname();
       java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> getHiddenCompanies();
       java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> getOldCompanies();
@@ -84,7 +84,7 @@ As we see above, the class diagram is just very simple.
       de.crowdcode.kissmda.testapp.AddressType getAddressType();
       void setAddressType(de.crowdcode.kissmda.testapp.AddressType addressType);
       java.util.SortedSet<de.crowdcode.kissmda.testapp.Person> getNewPersons();
-      void addNewPersons(de.crowdcode.kissmda.testapp.Person newPerson);
+      void addNewPerson(de.crowdcode.kissmda.testapp.Person newPerson);
       boolean isOld();
       void setOld(boolean old);
       de.crowdcode.kissmda.testapp.AddressSimpleType getAddressSimpleType();
