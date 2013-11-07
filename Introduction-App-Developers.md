@@ -181,6 +181,18 @@ As we see above, the class diagram is just very simple.
     }
 ```
 
+* Here is our generated Java Interface code for the **HeadquarterOffice Entity**:
+
+```
+    package de.crowdcode.kissmda.testapp;
+    public interface HeadquarterOffice {
+      java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> getCompanies();
+      void addCompany(de.crowdcode.kissmda.testapp.components.Company company);
+      String getName();
+      void setName(String name);
+    }
+```
+
 
 * Here is our generated Java Interface code for the **CompanyAttribute Entity**:
 
