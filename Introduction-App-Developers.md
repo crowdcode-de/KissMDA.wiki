@@ -76,8 +76,8 @@ As we see above, the class diagram is just very simple.
     package de.crowdcode.kissmda.testapp;
     public interface Address {
       Address getOldAddress();
-	  Collection getOldAddresses();
-	  Collection<String> getNewAddresses();
+      Collection getOldAddresses();
+      Collection<String> getNewAddresses();
     }
 ```
 
@@ -112,7 +112,7 @@ As we see above, the class diagram is just very simple.
     package de.crowdcode.kissmda.testapp;
     public interface AddressService {
       void createAddressFromPerson(Address address, Person person)
-	    throws CreateAddressException, CreatePersonException;
+        throws CreateAddressException, CreatePersonException;
     }
 ```
 
@@ -122,10 +122,10 @@ As we see above, the class diagram is just very simple.
     package de.crowdcode.kissmda.testapp;
     public interface PrivateAddressService extends AddressService {
       void createPrivateAddressFromPerson(Address privateAddress, Person person);
-	  Company getPrivateCompanyByPerson(Person person,
-	    PrivateCompany privateCompany) throws FinderException;
-	  Collection<Company> getCompanies(
-		SortedSet<CompanyAttribute<String, Integer>> companyAttributes);
+      Company getPrivateCompanyByPerson(Person person,
+        PrivateCompany privateCompany) throws FinderException;
+      Collection<Company> getCompanies(
+        SortedSet<CompanyAttribute<String, Integer>> companyAttributes);
     }
 
 ```
@@ -136,21 +136,21 @@ As we see above, the class diagram is just very simple.
     package de.crowdcode.kissmda.testapp.components;
     public interface Company {
       <T> void defineCompany(Collection<T> owners, T owner);
-	  Collection<Company> calculateCompanies(Collection<Company> companies,
-	    Collection<Person> persons);
-	  String getName();
-	  void setName(String name);
-	  double getValue();
-	  void setValue(double value);
-	  Date getCreated();
-	  void setCreated(Date created);
-	  CompanyAttribute<String, Integer> getCompanyAttribute();
-	  void setCompanyAttribute(CompanyAttribute<String, Integer> companyAttribute);
-	  Person getVirtualPerson();
-	  Collection<Person> getOldPersons();
-	  void setOldPersons(Collection<Person> oldPersons);
-	  HeadquarterOffice getHeadquarterOffice();
-	  void setHeadquarterOffice(HeadquarterOffice headquarterOffice);
+      Collection<Company> calculateCompanies(Collection<Company> companies,
+        Collection<Person> persons);
+      String getName();
+      void setName(String name);
+      double getValue();
+      void setValue(double value);
+      Date getCreated();
+      void setCreated(Date created);
+      CompanyAttribute<String, Integer> getCompanyAttribute();
+      void setCompanyAttribute(CompanyAttribute<String, Integer> companyAttribute);
+      Person getVirtualPerson();
+      Collection<Person> getOldPersons();
+      void setOldPersons(Collection<Person> oldPersons);
+      HeadquarterOffice getHeadquarterOffice();
+      void setHeadquarterOffice(HeadquarterOffice headquarterOffice);
     }
 ```
 
@@ -159,16 +159,16 @@ As we see above, the class diagram is just very simple.
 ```
     package de.crowdcode.kissmda.testapp;
     public interface PrivateCompany extends Company {
-	  Integer calculateRevenue();
-	  SortedSet<CompanyAttribute<String, Integer>> calculateCompanies(
-        Collection<CompanyAttribute> companyAttributes,
-		Set<CompanyAttribute<String, Integer>> companyCompleteAttributes);
-	  String getOwner();
-	  void setOwner(String owner);
-	  Collection<Company> getCompanies();
-	  void addCompany(Company company);
-	  SortedSet<CompanyAttribute<String, Integer>> getCompanyAttributes();
-	  void addCompanyAttribute(CompanyAttribute<String, Integer> companyAttribute);
+      Integer calculateRevenue();
+      SortedSet<CompanyAttribute<String, Integer>> calculateCompanies(
+      Collection<CompanyAttribute> companyAttributes,
+        Set<CompanyAttribute<String, Integer>> companyCompleteAttributes);
+      String getOwner();
+      void setOwner(String owner);
+      Collection<Company> getCompanies();
+      void addCompany(Company company);
+      SortedSet<CompanyAttribute<String, Integer>> getCompanyAttributes();
+      void addCompanyAttribute(CompanyAttribute<String, Integer> companyAttribute);
     }
 ```
 
@@ -178,9 +178,9 @@ As we see above, the class diagram is just very simple.
     package de.crowdcode.kissmda.testapp;
     public interface HeadquarterOffice {
       Collection<Company> getCompanies();
-	  void addCompany(Company company);
-	  String getName();
-	  void setName(String name);
+      void addCompany(Company company);
+      String getName();
+      void setName(String name);
     }
 ```
 
@@ -192,7 +192,7 @@ As we see above, the class diagram is just very simple.
     public interface CompanyAttribute<T, E> {
       void add(T element1, E element2);
       String getName();
-	  void setName(String name);
+      void setName(String name);
     }
 ```
 
