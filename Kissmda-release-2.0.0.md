@@ -16,6 +16,10 @@ import statements.
 
 [[resources/release-2.0.0/optimized-import.png]]
 
+* Now we can configure the Cartridges and Extensions in some order. Remember to register the event listeners first (subscribe) before you register the publisher.
+
+[[resources/release-2.0.0/pom-order-register.png]]
+
 * Some bug fixes and enhancements for KissMDA Simple Java Cartridge (see the closed issues below).
 
 * [[All closed issues for 2.0.0|https://github.com/crowdcode-de/KissMDA/issues?milestone=4&state=closed]]
