@@ -2,7 +2,7 @@
 With this you can do following things:
   * Define your Event.
   * Publish your Event through Event Bus. Here is an example how to inject your EventBus and publish
-your defined event:
+your defined event _PrimitiveTypeCodesCreatedEvent_:
 
 [[resources/release-2.0.0/publish-event.png]]
 
