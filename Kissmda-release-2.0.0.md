@@ -10,13 +10,13 @@ your defined event _PrimitiveTypeCodesCreatedEvent_:
 
 [[resources/release-2.0.0/subscribe-event.png]]
 
-* With the extension mechanism we implement an import statements optimizer. 
+* With the extension mechanism we implement an **import statements optimizer**. 
 Now the generated codes don't use fully qualified name, instead they use 
 import statements.
 
 [[resources/release-2.0.0/optimized-import.png]]
 
-* Now we can configure the Cartridges and Extensions in some order. Remember to register the event listeners first (subscribe) before you register the publisher.
+* Now we can configure the Cartridges and Extensions in some **order**. Remember to register the event listeners first (subscribe) before you register the publisher.
 
 [[resources/release-2.0.0/pom-order-register.png]]
 
