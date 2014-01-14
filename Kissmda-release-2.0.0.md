@@ -6,7 +6,7 @@ your defined event _PrimitiveTypeCodesCreatedEvent_:
 
 [[resources/release-2.0.0/publish-event.png]]
 
-  * React to the Event with Listener. Example can be found here: []()
+  * React to the Event with Listener. Example can be found here: [TypesExtensionHandler.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-extensions-examples/src/main/java/de/crowdcode/kissmda/extensions/examples/TypesExtensionHandler.java)
 
 
 
