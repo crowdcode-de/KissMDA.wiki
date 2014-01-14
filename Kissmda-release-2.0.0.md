@@ -1,5 +1,8 @@
-* Extension Mechanism with Event, Event Bus and Listener: we added extension mechanism. 
-With this you can react to the predefined events. Example can be found here: []()
+* **Extension Mechanism with Event, Event Bus and Listener:** we added extension mechanism. 
+With this you can do following things:
+  * Define your Event
+  * Publish your Event through Event Bus
+  * React to the Event with Listener. Example can be found here: []()
 
 [[resources/release-2.0.0/publish-event.png]]
 
