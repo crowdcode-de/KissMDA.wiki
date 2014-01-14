@@ -1,12 +1,13 @@
 * **Extension Mechanism with Event, Event Bus and Listener:** we added extension mechanism. 
 With this you can do following things:
-  * Define your Event.
-  * Publish your Event through Event Bus. Here is an example how to inject your EventBus and publish
+
+(1) Define your Event.
+(2) Publish your Event through Event Bus. Here is an example how to inject your EventBus and publish
 your defined event _PrimitiveTypeCodesCreatedEvent_:
 
 [[resources/release-2.0.0/publish-event.png]]
 
-  * Subscribe and react to the Event with Listener. Example can be found here: [TypesExtensionHandler.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-extensions-examples/src/main/java/de/crowdcode/kissmda/extensions/examples/TypesExtensionHandler.java). Here is the code snippet:
+(3) Subscribe and react to the Event with Listener. Example can be found here: [TypesExtensionHandler.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-extensions-examples/src/main/java/de/crowdcode/kissmda/extensions/examples/TypesExtensionHandler.java). Here is the code snippet:
 
 [[resources/release-2.0.0/subscribe-event.png]]
 
