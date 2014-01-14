@@ -6,15 +6,15 @@ your defined event _PrimitiveTypeCodesCreatedEvent_:
 
 [[resources/release-2.0.0/publish-event.png]]
 
-  * React to the Event with Listener. Example can be found here: [TypesExtensionHandler.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-extensions-examples/src/main/java/de/crowdcode/kissmda/extensions/examples/TypesExtensionHandler.java)
+  * Subscribe and react to the Event with Listener. Example can be found here: [TypesExtensionHandler.java](https://github.com/crowdcode-de/KissMDA/blob/master/cartridges/kissmda-extensions-examples/src/main/java/de/crowdcode/kissmda/extensions/examples/TypesExtensionHandler.java). Here is the code snippet:
 
-
+[[resources/release-2.0.0/subscribe-event.png]]
 
 * With the extension mechanism we implement an import statements optimizer. 
 Now the generated codes don't use fully qualified name, instead they use 
 import statements.
 
-pic
+[[resources/release-2.0.0/optimized-import.png]]
 
 * Some bug fixes and enhancements for KissMDA Simple Java Cartridge (see the closed issues below).
 
