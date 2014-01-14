@@ -1,7 +1,7 @@
 * Extension Mechanism with Event, Event Bus and Listener: we added extension mechanism. 
 With this you can react to the predefined events. Example can be found here: []()
 
-(resources/release-2.0.0/publish-event.png)
+[resources/release-2.0.0/publish-event.png]
 
 * With the extension mechanism we implement an import statements optimizer. 
 Now the generated codes don't use fully qualified name, instead they use 
