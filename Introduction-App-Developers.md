@@ -161,7 +161,7 @@ As we see above, the class diagram is just very simple.
     public interface PrivateCompany extends Company {
       Integer calculateRevenue();
       SortedSet<CompanyAttribute<String, Integer>> calculateCompanies(
-      Collection<CompanyAttribute> companyAttributes,
+        Collection<CompanyAttribute> companyAttributes,
         Set<CompanyAttribute<String, Integer>> companyCompleteAttributes);
       String getOwner();
       void setOwner(String owner);
