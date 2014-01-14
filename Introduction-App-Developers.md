@@ -44,28 +44,29 @@ As we see above, the class diagram is just very simple.
 * Just use **mvn generate-sources** to generate the codes.
 * Don't forget this: **never ever** put the generated files into the versioning system (Git, SVN)!
 * In Maven we have "target" directory. Our generated Java source codes can be found in this standard Maven directory: **target/generated-sources/java**.
-* We also generate all the UML documentation to each class, property and method as **Javadoc** elements. For the sake of clarity we don't show the Javadocs in the files generated below.
+* We also generate all the UML documentation to each class, property and method as **Javadoc** elements. For sake of clarity we don't show the Javadocs in the files generated below. 
+* We also otimized the import commands (please see: [kissmda-extensions-import-packer](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-extensions-import-packer)) We omit the import text in the example below for clarity.
 * Here is our generated Java Interface code for the **Person Entity**:
 
 ```
     package de.crowdcode.kissmda.testapp;
     public interface Person {
       Integer calculateAge();
-      Boolean isInRetirement();
-      java.util.Date[] run(byte[] content);
-      void changeLastAddress(de.crowdcode.kissmda.testapp.Address address,  Boolean isLastOne);
-      java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> calculateOldCompanies();
-      String getName();
-      void setName(String name);
-      java.util.Collection<de.crowdcode.kissmda.testapp.Address> getAddresses();
-      void addAddress(de.crowdcode.kissmda.testapp.Address address);
-      de.crowdcode.kissmda.testapp.components.Company getCompany();
-      void setCompany(de.crowdcode.kissmda.testapp.components.Company company);
-      java.util.Set<de.crowdcode.kissmda.testapp.Address> getNewAddresses();
-      void addNewAddress(de.crowdcode.kissmda.testapp.Address newAddress);
-      String getNickname();
-      java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> getHiddenCompanies();
-      java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> getOldCompanies();
+	  Date[] run(byte[] content);
+	  void changeLastAddress(Address address, Boolean isLastOne);
+	  Collection<Company> calculateOldCompanies();
+	  String getName();
+	  void setName(String name);
+	  Collection<Address> getAddresses();
+	  void addAddress(Address address);
+	  Company getCompany();
+	  void setCompany(Company company);
+	  Set<Address> getNewAddresses();
+	  void addNewAddress(Address newAddress);
+	  String getNickname();
+	  Collection<Company> getHiddenCompanies();
+	  Boolean isInRetirement();
+	  Collection<Company> getOldCompanies();
     }
 ```
 
@@ -74,21 +75,9 @@ As we see above, the class diagram is just very simple.
 ```
     package de.crowdcode.kissmda.testapp;
     public interface Address {
-      de.crowdcode.kissmda.testapp.Address getOldAddress();
-      java.util.Collection getOldAddresses();
-      java.util.Collection<String> getNewAddresses();
-      String getStreet();
-      void setStreet(String street);
-      de.crowdcode.kissmda.testapp.Person getPerson();
-      void setPerson(de.crowdcode.kissmda.testapp.Person person);
-      de.crowdcode.kissmda.testapp.AddressType getAddressType();
-      void setAddressType(de.crowdcode.kissmda.testapp.AddressType addressType);
-      java.util.SortedSet<de.crowdcode.kissmda.testapp.Person> getNewPersons();
-      void addNewPerson(de.crowdcode.kissmda.testapp.Person newPerson);
-      boolean isOld();
-      void setOld(boolean old);
-      de.crowdcode.kissmda.testapp.AddressSimpleType getAddressSimpleType();
-      void setAddressSimpleType(de.crowdcode.kissmda.testapp.AddressSimpleType addressSimpleType);      
+      Address getOldAddress();
+	  Collection getOldAddresses();
+	  Collection<String> getNewAddresses();
     }
 ```
 
@@ -122,10 +111,8 @@ As we see above, the class diagram is just very simple.
 ```
     package de.crowdcode.kissmda.testapp;
     public interface AddressService {
-      void createAddressFromPerson(de.crowdcode.kissmda.testapp.Address address,
-        de.crowdcode.kissmda.testapp.Person person) throws 
-          de.crowdcode.kissmda.testapp.exceptions.CreateAddressException, 
-          de.crowdcode.kissmda.testapp.exceptions.CreatePersonException;
+      void createAddressFromPerson(Address address, Person person)
+	    throws CreateAddressException, CreatePersonException;
     }
 ```
 
@@ -133,13 +120,12 @@ As we see above, the class diagram is just very simple.
 
 ```
     package de.crowdcode.kissmda.testapp;
-    public interface PrivateAddressService extends de.crowdcode.kissmda.testapp.AddressService {
-      void createPrivateAddressFromPerson(de.crowdcode.kissmda.testapp.Address privateAddress,
-        de.crowdcode.kissmda.testapp.Person person);
-      de.crowdcode.kissmda.testapp.components.Company getPrivateCompanyByPerson(
-        de.crowdcode.kissmda.testapp.Person person, 
-        de.crowdcode.kissmda.testapp.PrivateCompany privateCompany) throws
-          de.crowdcode.kissmda.testapp.exceptions.FinderException;
+    public interface PrivateAddressService extends AddressService {
+      void createPrivateAddressFromPerson(Address privateAddress, Person person);
+	  Company getPrivateCompanyByPerson(Person person,
+	    PrivateCompany privateCompany) throws FinderException;
+	  Collection<Company> getCompanies(
+		SortedSet<CompanyAttribute<String, Integer>> companyAttributes);
     }
 
 ```
@@ -149,24 +135,22 @@ As we see above, the class diagram is just very simple.
 ```
     package de.crowdcode.kissmda.testapp.components;
     public interface Company {
-      <T> void defineCompany(java.util.Collection<T> owners, T owner);
-      java.util.Collection<de.crowdcode.kissmda.testapp.components.Company>
-        calculateCompanies(java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> companies,
-        java.util.Collection<de.crowdcode.kissmda.testapp.Person> persons);
-      String getName();
-      void setName(String name);
-      double getValue();
-      void setValue(double value);
-      java.util.Date getCreated();
-      void setCreated(java.util.Date created);
-      de.crowdcode.kissmda.testapp.CompanyAttribute<String, Integer> getCompanyAttribute();
-      void setCompanyAttribute(de.crowdcode.kissmda.testapp.CompanyAttribute<String, Integer>   
-        companyAttribute);
-      de.crowdcode.kissmda.testapp.Person getVirtualPerson();
-      java.util.Collection<de.crowdcode.kissmda.testapp.Person> getOldPersons();
-      void setOldPersons(java.util.Collection<de.crowdcode.kissmda.testapp.Person> oldPersons);
-      de.crowdcode.kissmda.testapp.HeadquarterOffice getHeadquarterOffice();
-      void setHeadquarterOffice(de.crowdcode.kissmda.testapp.HeadquarterOffice headquarterOffice);
+      <T> void defineCompany(Collection<T> owners, T owner);
+	  Collection<Company> calculateCompanies(Collection<Company> companies,
+	    Collection<Person> persons);
+	  String getName();
+	  void setName(String name);
+	  double getValue();
+	  void setValue(double value);
+	  Date getCreated();
+	  void setCreated(Date created);
+	  CompanyAttribute<String, Integer> getCompanyAttribute();
+	  void setCompanyAttribute(CompanyAttribute<String, Integer> companyAttribute);
+	  Person getVirtualPerson();
+	  Collection<Person> getOldPersons();
+	  void setOldPersons(Collection<Person> oldPersons);
+	  HeadquarterOffice getHeadquarterOffice();
+	  void setHeadquarterOffice(HeadquarterOffice headquarterOffice);
     }
 ```
 
@@ -174,10 +158,17 @@ As we see above, the class diagram is just very simple.
 
 ```
     package de.crowdcode.kissmda.testapp;
-    public interface PrivateCompany extends de.crowdcode.kissmda.testapp.components.Company {
-      Integer calculateRevenue();
-      String getOwner();
-      void setOwner(String owner);
+    public interface PrivateCompany extends Company {
+	  Integer calculateRevenue();
+	  SortedSet<CompanyAttribute<String, Integer>> calculateCompanies(
+        Collection<CompanyAttribute> companyAttributes,
+		Set<CompanyAttribute<String, Integer>> companyCompleteAttributes);
+	  String getOwner();
+	  void setOwner(String owner);
+	  Collection<Company> getCompanies();
+	  void addCompany(Company company);
+	  SortedSet<CompanyAttribute<String, Integer>> getCompanyAttributes();
+	  void addCompanyAttribute(CompanyAttribute<String, Integer> companyAttribute);
     }
 ```
 
@@ -186,10 +177,10 @@ As we see above, the class diagram is just very simple.
 ```
     package de.crowdcode.kissmda.testapp;
     public interface HeadquarterOffice {
-      java.util.Collection<de.crowdcode.kissmda.testapp.components.Company> getCompanies();
-      void addCompany(de.crowdcode.kissmda.testapp.components.Company company);
-      String getName();
-      void setName(String name);
+      Collection<Company> getCompanies();
+	  void addCompany(Company company);
+	  String getName();
+	  void setName(String name);
     }
 ```
 
@@ -201,7 +192,7 @@ As we see above, the class diagram is just very simple.
     public interface CompanyAttribute<T, E> {
       void add(T element1, E element2);
       String getName();
-      void setName(String name);
+	  void setName(String name);
     }
 ```
 
