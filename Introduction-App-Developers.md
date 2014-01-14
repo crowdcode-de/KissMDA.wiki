@@ -45,7 +45,7 @@ As we see above, the class diagram is just very simple.
 * Don't forget this: **never ever** put the generated files into the versioning system (Git, SVN)!
 * In Maven we have "target" directory. Our generated Java source codes can be found in this standard Maven directory: **target/generated-sources/java**.
 * We also generate all the UML documentation to each class, property and method as **Javadoc** elements. For sake of clarity we don't show the Javadocs in the files generated below. 
-* We also otimized the import commands (please see: [kissmda-extensions-import-packer](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-extensions-import-packer)). We omit the import text in the example below for clarity.
+* We also otimize the import commands (please see: [kissmda-extensions-import-packer](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-extensions-import-packer)). We omit the import text in the example below for clarity.
 * Here is our generated Java Interface code for the **Person Entity**:
 
 ```
@@ -277,4 +277,4 @@ As we see above, the class diagram is just very simple.
 * Don't forget to write the test, just like [this](https://github.com/crowdcode-de/KissMDA/tree/master/app-examples/kissmda-app-test/src/test/java/de/crowdcode/kissmda/examples/apptest)
 
 #### (7) Enjoy your coffee and the nice documentation which is always up-to-date!
-Yes, **this is the reality:** you always have up-to-date documentation on a very high level. This means you will have a very good overview about your application at any time!
+Yes, **this is the reality:** you always have up-to-date documentation on a very high level **and** your generated codes look beautiful!. This means you will have a very good overview about your application at any time!
