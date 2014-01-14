@@ -1,10 +1,14 @@
 * **Extension Mechanism with Event, Event Bus and Listener:** we added extension mechanism. 
 With this you can do following things:
-  * Define your Event
-  * Publish your Event through Event Bus
-  * React to the Event with Listener. Example can be found here: []()
+  * Define your Event.
+  * Publish your Event through Event Bus. Here is an example how to inject your EventBus and publish
+your defined event:
 
 [[resources/release-2.0.0/publish-event.png]]
+
+  * React to the Event with Listener. Example can be found here: []()
+
+
 
 * With the extension mechanism we implement an import statements optimizer. 
 Now the generated codes don't use fully qualified name, instead they use 
