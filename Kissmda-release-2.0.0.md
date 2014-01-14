@@ -1,0 +1,14 @@
+* Extension Mechanism with Event, Event Bus and Listener: we added extension mechanism. 
+With this you can react to the predefined events. Example can be found here: []()
+
+(resources/release-2.0.0/publish-event.png)
+
+* With the extension mechanism we implement an import statements optimizer. 
+Now the generated codes don't use fully qualified name, instead they use 
+import statements.
+
+pic
+
+* Some bug fixes and enhancements for KissMDA Simple Java Cartridge (see the closed issues below).
+
+* [[All closed issues for 2.0.0|https://github.com/crowdcode-de/KissMDA/issues?milestone=4&state=closed]]
