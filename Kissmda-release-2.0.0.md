@@ -11,8 +11,8 @@ your defined event _PrimitiveTypeCodesCreatedEvent_:
 
 [[resources/release-2.0.0/subscribe-event.png]]
 
-**(2)** With the extension mechanism we implement an **import statements optimizer**. 
-Now the generated codes don't use fully qualified name, instead they use 
+**(2)** With the extension mechanism we implemented an **import statements optimizer**. 
+Now the generated codes don't use fully qualified name, instead they use optimized
 import statements.
 
 [[resources/release-2.0.0/optimized-import.png]]
@@ -21,6 +21,6 @@ import statements.
 
 [[resources/release-2.0.0/pom-order-register.png]]
 
-**(4)** Some bug fixes and enhancements for KissMDA Simple Java Cartridge (see the closed issues below).
+**(4)** We did some bug fixes and enhancements for KissMDA Simple Java Cartridge (see the closed issues below).
 
 **(5)** [[All closed issues for 2.0.0|https://github.com/crowdcode-de/KissMDA/issues?milestone=4&state=closed]]
