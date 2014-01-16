@@ -1,5 +1,6 @@
 This is the releases of KissMDA.
 
+* [[Final Release 2.0.1 - 2014-01-16|KissMDA-Release-2.0.1]]
 * [[Final Release 2.0.0 - 2014-01-14|KissMDA-Release-2.0.0]]
 * [[Final Release 1.4.0 - 2013-10-18|KissMDA-Release-1.4.0]]
 * [[Final Release 1.3.0 - 2013-10-11|KissMDA-Release-1.3.0]]
