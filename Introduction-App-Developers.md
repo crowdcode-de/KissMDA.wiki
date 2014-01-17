@@ -45,7 +45,7 @@ As we see above, the class diagram is just very simple.
 * Don't forget this: **never ever** put the generated files into the versioning system (Git, SVN)!
 * In Maven we have "target" directory. Our generated Java source codes can be found in this standard Maven directory: **target/generated-sources/java**.
 * We also generate all the UML documentation to each class, property and method as **Javadoc** elements. For sake of clarity we don't show the Javadocs in the files generated below. 
-* We also otimize the import commands (please see: [kissmda-extensions-import-packer](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-extensions-import-packer)). We omit the import text in the example below for clarity.
+* We also optimize the import statements (please see: [kissmda-extensions-import-packer](https://github.com/crowdcode-de/KissMDA/tree/master/cartridges/kissmda-extensions-import-packer)). We omit the import statements in the example below for clarity.
 * Here is our generated Java Interface code for the **Person Entity**:
 
 ```
