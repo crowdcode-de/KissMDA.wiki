@@ -78,6 +78,20 @@ As we see above, the class diagram is just very simple.
       Address getOldAddress();
       Collection getOldAddresses();
       Collection<String> getNewAddresses();
+      String getStreet();
+      void setStreet(String street);
+      Person getPerson();
+      void setPerson(Person person);
+      AddressType getAddressType();
+      void setAddressType(AddressType addressType);
+      SortedSet<Person> getNewPersons();
+      void addNewPerson(Person newPerson);
+      boolean isOld();
+      void setOld(boolean old);
+      AddressSimpleType getAddressSimpleType();
+      void setAddressSimpleType(AddressSimpleType addressSimpleType);
+      AddressComplexType getAddressComplexType();
+      void setAddressComplexType(AddressComplexType addressComplexType);
     }
 ```
 
