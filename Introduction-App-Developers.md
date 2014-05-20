@@ -120,6 +120,32 @@ As we see above, the class diagram is just very simple.
     }
 ```
 
+* Here is our generated Java Enumeration for the **AddressComplexType Enumeration**:
+
+```
+    package de.crowdcode.kissmda.testapp;
+    public enum AddressComplexType {
+      HOME(1, "Aloha", "Lofi"), OFFICE(2, "no comment", "KissMDA");
+      Integer type;
+      String comment;
+      String name;
+      private AddressComplexType(Integer type, String comment, String name) {
+        this.type = type;
+        this.comment = comment;
+        this.name = name;
+      }
+      public Integer getType() {
+        return type;
+      }
+      public String getComment() {
+        return comment;
+      }
+      public String getName() {
+        return name;
+      }
+    }
+```
+
 * Here is our generated Java Interface code for the **AddressService Service**:
 
 ```
