@@ -64,7 +64,7 @@ public class SimpleJavaTransformer implements Transformer {
 
 ```
 ...
-                        // Get the root package
+			// Get the root package
 			org.eclipse.uml2.uml.Package outPackage = getRootPackage(context);
 			sourceDirectoryPackageName = "";
 
@@ -105,7 +105,7 @@ Here is an example creating a Java method with JDT: [InterfaceGenerator.java](ht
 
 ```
 ...
-        @SuppressWarnings("unchecked")
+	@SuppressWarnings("unchecked")
 	public TypeDeclaration generateClass(Class clazz, AST ast,
 			CompilationUnit cu) {
 		String className = getClassName(clazz);
@@ -125,7 +125,7 @@ Here is an example of a JUnit test class: [InterfaceGeneratorTest.java](https://
 
 ```
 ...
-        @SuppressWarnings("unchecked")
+	@SuppressWarnings("unchecked")
 	public void testGenerateClass() {
 		Class clazz = mock(Class.class);
 		when(clazz.getQualifiedName()).thenReturn(
